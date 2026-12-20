@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shreshta714-polaris.github.io/sitemap.xml

@@ -1,0 +1,21 @@
+# Shreshta Nagesh
+
+> Analyst combining strategy and operations analytics with financial and quantitative modeling. M.S. in Management (UIUC Gies, GPA 3.87/4.00) with an Economics background. Based in Urbana, IL; open to relocation across the U.S. and to 2027 full-time roles (eligible for F-1 OPT / STEM OPT).
+
+## Resume
+- [Resume (Markdown)](https://shreshta714-polaris.github.io/resume.md): Clean text resume
+- [Full context file](https://shreshta714-polaris.github.io/llms-full.txt): Resume, projects, and skills in one file
+- [Analyst Resume (PDF)](https://shreshta714-polaris.github.io/resume-analyst.pdf)
+- [Finance Resume (PDF)](https://shreshta714-polaris.github.io/resume-finance.pdf)
+
+## Projects
+- [Aircraft Lease Cash Flow & Valuation Model](https://github.com/shreshta714-polaris/aviation-lease-financial-model): 144-month Excel model for Boeing 737-800 and Airbus A320neo acquisitions
+- [RetailPulse: Retail Sales Intelligence](https://github.com/shreshta714-polaris/retailpulse-sales-intelligence): Python, Azure SQL, and Power BI pipeline over 51,290 transactions
+- [Portfolio site](https://shreshta714-polaris.github.io/): Includes the Lazers' Edge business development case study
+
+## Profiles
+- [GitHub](https://github.com/shreshta714-polaris)
+- [LinkedIn](https://www.linkedin.com/in/shreshtanag/)
+
+## Optional
+- Email: shreshtanag09@gmail.com
