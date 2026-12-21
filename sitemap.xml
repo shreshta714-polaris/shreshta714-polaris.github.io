@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://shreshta714-polaris.github.io/</loc></url>
-<url><loc>https://shreshta714-polaris.github.io/resume.md</loc></url>
-<url><loc>https://shreshta714-polaris.github.io/llms.txt</loc></url>
-<url><loc>https://shreshta714-polaris.github.io/llms-full.txt</loc></url>
+  <url><loc>https://shreshta714-polaris.github.io/</loc></url>
+  <url><loc>https://shreshta714-polaris.github.io/index.md</loc></url>
+  <url><loc>https://shreshta714-polaris.github.io/resume.md</loc></url>
+  <url><loc>https://shreshta714-polaris.github.io/llms.txt</loc></url>
+  <url><loc>https://shreshta714-polaris.github.io/llms-full.txt</loc></url>
+  <url><loc>https://shreshta714-polaris.github.io/Shreshta_Resume_GA.pdf</loc></url>
+  <url><loc>https://shreshta714-polaris.github.io/Shreshta_Resume_Finance.pdf</loc></url>
 </urlset>
