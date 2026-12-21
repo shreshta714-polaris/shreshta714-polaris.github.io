@@ -96,7 +96,7 @@ B2B growth strategy — course consulting project, Champaign, IL.
 
 ## Work experience
 
-### Research Assistant — UIUC Gies College of Business
+### Research Assistant — Gies College of Business, University of Illinois Urbana-Champaign
 
 June 2026 – Present · Champaign, IL
 
@@ -104,7 +104,7 @@ June 2026 – Present · Champaign, IL
 - Parameterized probabilistic models in NumPy and linked 50+ ipywidgets controls to Matplotlib visualizations for scenario and sensitivity analysis of order effects, interference, market-share outcomes, and decision thresholds.
 - Led Claude AI workflow prototyping with faculty to break multi-step probabilistic problems into reusable analytical frameworks and instructional guidance.
 
-### Enrollment Operations & CRM Ambassador — UIUC Gies College of Business
+### Enrollment Operations & CRM Ambassador — Gies College of Business, University of Illinois Urbana-Champaign
 
 August 2025 – May 2026 · Champaign, IL
 
@@ -112,7 +112,7 @@ August 2025 – May 2026 · Champaign, IL
 - Managed segmented outreach across email, phone, WhatsApp, and LinkedIn, matching each interaction to the prospect's interest and decision stage.
 - Standardized stage-specific information and handoffs between admissions and faculty, reducing reliance on individual memory and informal coordination.
 
-### Business Operations & Analytics Lead — Zenith Precision Pvt. Ltd.
+### Business Operations & Analytics Lead — Zenith Precision Private Limited
 
 February – May 2025 · India
 

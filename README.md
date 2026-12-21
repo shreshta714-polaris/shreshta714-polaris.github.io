@@ -29,3 +29,12 @@ This is a static GitHub Pages site. Keep all site-local URLs relative to the rep
 ## Project explorer
 
 The Projects gallery links to six dedicated, deep-linkable case study pages. Native charts present published aggregate source findings, with interactive metric selection for RetailPulse and Revenue Activation OS, and clearly labeled illustrative capital-structure arithmetic for aviation. Third-party workbooks and Streamlit are linked rather than claimed to run natively on GitHub Pages. CSS motion respects prefers-reduced-motion.
+
+## Organization marks
+
+The original Illinois Block I and Zenith Precision wordmark are used only to identify the organizations in the professional experience section. Logos retain their original colors and proportions; their appearance does not imply endorsement.
+
+- Illinois: [official brand guidelines](https://brand.illinois.edu/visual-identity/logo) · [published Block I asset](https://brand.illinois.edu/wp-content/uploads/2024/02/Block-I-orange-white-background.png).
+- Zenith Precision: [official company site](https://zenithprecision.in/about-us/) · [published logo asset](https://zenithprecision.in/wp/wp-content/uploads/zenith-precision-logo-320.png).
+
+The homepage and experience page contain the same full role bullets from the text resume inside expandable sections.

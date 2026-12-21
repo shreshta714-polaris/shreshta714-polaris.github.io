@@ -108,3 +108,26 @@ body[data-page="home"] .hero{grid-template-areas:"portrait" "copy" "facts";gap:2
 .portrait-frame{box-shadow:4px 4px 0 #e8dccc;border-radius:48% 48% 15px 15px}
 }
 @media(prefers-reduced-motion:reduce){.portrait-greeting:active .portrait-frame{transform:none}.portrait-greeting.is-blushing .portrait-cheek{animation:none;opacity:.82}}
+
+/* Official employer identifiers; preserve original mark proportions and colors. */
+.career-header{grid-template-columns:145px minmax(0,1fr) minmax(118px,200px);gap:19px}
+.career-logo{display:grid;place-items:center;width:145px;height:72px;border:1px solid var(--line);border-radius:11px;overflow:hidden;background:#fff;flex:none}
+.career-logo img{display:block;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain}
+.illinois-logo img{width:68px;height:68px}
+.zenith-logo{background:#234638;border-color:#234638;padding:9px}
+.zenith-logo img{height:auto;width:100%;max-height:54px}
+.career-organization{font-size:clamp(15px,1.5vw,19px);font-weight:750;color:var(--ink);line-height:1.37;margin-bottom:4px}
+.career-identity h2,.career-identity h3,.experience .career-identity h2{font-size:clamp(21px,2.05vw,27px)}
+.career-disclosure{margin-left:164px}
+.career-work{max-width:none}
+.career-work .tags{margin:12px 0 0}
+@media(max-width:760px){
+.career-header{grid-template-columns:96px minmax(0,1fr);gap:9px 11px}
+.career-logo{width:96px;height:62px;border-radius:9px}
+.illinois-logo img{width:60px;height:60px}
+.zenith-logo{padding:5px}
+.career-organization{font-size:15px;line-height:1.35}
+.career-identity h2,.career-identity h3,.experience .career-identity h2{font-size:21px}
+.career-disclosure{margin-left:107px}
+.career-work,.career-list-full .career-work{margin-left:-107px;padding:15px}
+}
