@@ -4,7 +4,7 @@
 
 Portfolio: https://shreshta714-polaris.github.io/
 
-- Location: Urbana, Illinois; open to relocation across the U.S.
+- Location: Champaign, Illinois; open to relocation across the U.S.
 - Availability: 2027 full-time roles.
 - Work authorization: Open to U.S. full-time roles (eligible for F-1 OPT / STEM OPT).
 - Target roles: Business Process Analyst, Strategy & Operations Analyst, Data / Business Analyst, Quantitative / Financial Analyst, FP&A Analyst.

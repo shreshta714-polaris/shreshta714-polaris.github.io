@@ -2,7 +2,7 @@
 
 Analyst combining strategy and operations analytics with financial and quantitative modeling. M.S. in Management, UIUC Gies College of Business.
 
-- Location: Urbana, IL (open to relocation across the U.S.)
+- Location: Champaign, IL (open to relocation across the U.S.)
 - Availability: Available for 2027 full-time roles
 - Work authorization: Open to U.S. full-time roles (eligible for F-1 OPT / STEM OPT)
 - Target roles: Business Process Analyst, Strategy & Operations Analyst, Data / Business Analyst, Quantitative / Financial Analyst, FP&A Analyst
