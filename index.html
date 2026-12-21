@@ -64,8 +64,8 @@
     }
   </style>
   <script src="portfolio-highlights.js?v=3" defer></script>
-  <link rel="stylesheet" href="lanyard.css?v=1">
-  <script src="lanyard.js?v=1" defer></script>
+  <link rel="stylesheet" href="lanyard.css?v=2">
+  <script src="lanyard.js?v=2" defer></script>
   <link rel="stylesheet" href="dark-theme.css?v=1">
 </head>
 <body data-page="home" id="top">
@@ -140,6 +140,8 @@
 <section class="hero container" id="home">
   <div class="hero-profile">
     <div class="badge-stage" id="badge-stage">
+      <canvas id="badge-canvas" class="badge-canvas" hidden tabindex="-1" role="button" aria-label="Interactive 3D portfolio badge" aria-describedby="badge-controls"></canvas>
+      <span id="badge-controls" class="badge-controls" hidden>Drag to move and turn the badge. Double-click or press F to flip it. Press Enter to interact with the portrait.</span>
       <div class="badge-rig" id="badge-rig">
         <div class="badge-lanyard" aria-hidden="true"></div>
         <div class="badge-clip" aria-hidden="true"></div>
@@ -240,3 +242,4 @@
 </footer>
 </body>
 </html>
+
