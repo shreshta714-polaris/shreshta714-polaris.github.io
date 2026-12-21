@@ -1,0 +1,33 @@
+/* Original lanyard badge: CSS materials, real DOM text and a lightweight
+   pendulum simulation. Static and keyboard accessible without JS. */
+.hero-profile{min-width:0;display:grid;place-items:center}
+.badge-stage{width:min(100%,420px);perspective:1000px;display:grid;justify-items:center;padding:3px 18px 20px;isolation:isolate;overflow:visible}
+.badge-rig{--swing:0deg;--twist:0deg;width:min(100%,296px);display:grid;justify-items:center;transform-origin:50% 2px;transform:rotate(var(--swing)) rotateY(var(--twist));position:relative}
+.badge-lanyard{position:relative;width:33px;height:90px;z-index:1}
+.badge-lanyard::before,.badge-lanyard::after{content:"";position:absolute;top:0;width:13px;height:100%;border-radius:2px;background:repeating-linear-gradient(0deg,#ffffff06 0 1px,transparent 1px 3px),linear-gradient(90deg,#6d3046,#af5874 48%,#713046);border:1px solid #b9798e33;box-shadow:2px 3px 7px #0004}
+.badge-lanyard::before{left:6px;transform:rotate(-4deg)}
+.badge-lanyard::after{right:6px;transform:rotate(4deg)}
+.badge-clip{width:20px;height:33px;border-radius:6px 6px 9px 9px;background:linear-gradient(90deg,#454145,#bbb0b4 25%,#777075 48%,#cfc5c8 70%,#4d484a);border:1px solid #655d61;margin:-3px 0 -10px;position:relative;z-index:3;box-shadow:0 2px 5px #0007}
+.badge-clip::after{content:"";position:absolute;left:5px;right:5px;top:13px;height:12px;border-radius:4px;border:1px solid #ded5d7;background:#322d30}
+.badge-card{position:relative;width:100%;border-radius:17px;padding:24px 15px 19px;background:linear-gradient(140deg,#383336 0%,#262325 45%,#181719 100%);border:1px solid #786471;box-shadow:0 23px 42px #0006,0 3px 0 #161416,inset 0 1px 0 #ffffff18;text-align:center;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+.badge-card::before{content:"";position:absolute;top:7px;left:50%;translate:-50% 0;width:36px;height:9px;background:#151315;border:1px solid #665a60;border-radius:5px;box-shadow:inset 0 2px 3px #0007}
+.badge-card.is-dragging{cursor:grabbing}
+.badge-card .portrait-greeting{width:100%;border-radius:9px;cursor:inherit;touch-action:pan-y}
+.badge-card .portrait-frame{border-radius:9px;box-shadow:none;border-color:#68505d;background:radial-gradient(ellipse at 52% 32%,#78636b 0%,#65505a 44%,#3f3038 100%);isolation:isolate}
+.badge-card .portrait-frame img{pointer-events:none}
+.badge-card .portrait-greeting:active .portrait-frame{transform:none}
+.badge-card .badge-name{font:400 clamp(23px,2.3vw,31px)/1.13 var(--serif)!important;letter-spacing:-.035em;color:#f2eeea;margin:17px 0 5px!important}
+.badge-role{font-size:11px;line-height:1.45;font-weight:600;letter-spacing:.045em;color:#d8a1b2}
+.badge-identity{border-bottom:1px solid #745867;padding-bottom:12px}
+@media(max-width:760px){
+  .badge-stage{width:min(100%,300px);padding:0 20px 8px}
+  .badge-rig{width:min(100%,228px)}
+  .badge-lanyard{height:52px}
+  .badge-card{padding:22px 12px 14px;border-radius:13px}
+  .badge-card .badge-name{font-size:25px!important;margin-top:13px!important}
+  .badge-role{font-size:10px;letter-spacing:0}
+  .badge-identity{padding-bottom:9px}
+}
+@media(max-width:350px){.badge-stage{padding-inline:15px}.badge-rig{width:min(100%,205px)}.badge-card .badge-name{font-size:22px!important}}
+@media(prefers-reduced-motion:reduce){.badge-rig{transform:none!important}.badge-card{cursor:default}.badge-card .portrait-greeting{cursor:pointer}}
+@media print{.badge-lanyard,.badge-clip{display:none}.badge-rig{transform:none!important}.badge-card{background:white;border:0;box-shadow:none;color:#302229}.badge-card .badge-name{color:#302229}.badge-role{color:#66575b}.badge-card .portrait-frame{box-shadow:none}}

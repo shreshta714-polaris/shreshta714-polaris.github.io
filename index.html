@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Shreshta Nagesh | Strategy, Operations &amp; Business Analytics</title>
   <meta name="description" content="Portfolio overview of Shreshta Nagesh: interactive analyst cases, selected projects, experience, education, skills, and resume.">
-  <meta name="theme-color" content="#f9f5ee">
+  <meta name="theme-color" content="#211f21">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://shreshta714-polaris.github.io/">
   <link rel="describedby" href="llms.txt">
@@ -34,7 +34,7 @@
   <style>
     /* First-visit welcome: independent of page loading and safe if JavaScript is disabled. */
     .welcome-intro[hidden]{display:none!important}
-    .welcome-intro{position:fixed;inset:0;z-index:1000;display:grid;grid-template-rows:auto 1fr auto;align-items:center;padding:clamp(22px,5vw,62px);background:radial-gradient(ellipse at 50% 72%,#82465c 0%,#65283f 38%,#452032 100%);color:#fff7ec;overflow:hidden;animation:welcome-reveal-page .38s 2.45s ease both}
+    .welcome-intro{position:fixed;inset:0;z-index:1000;display:grid;grid-template-rows:auto 1fr auto;align-items:center;padding:clamp(22px,5vw,62px);background:radial-gradient(ellipse at 50% 72%,#6f3b4e 0%,#30282d 46%,#111011 100%);color:#fff7ec;overflow:hidden;animation:welcome-reveal-page .38s 2.45s ease both}
     .welcome-brand{font:500 clamp(14px,1.7vw,20px)/1.3 var(--sans,system-ui,sans-serif);letter-spacing:.08em}
     .welcome-center{display:grid;justify-items:center;align-content:center;gap:clamp(17px,3vw,32px);min-width:0}
     .welcome-greeting{font:400 clamp(56px,12vw,144px)/1.1 var(--serif,Georgia,serif);letter-spacing:-.035em;text-align:center;max-width:100%;overflow-wrap:anywhere;animation:welcome-word .34s cubic-bezier(.22,.7,.35,1) both}
@@ -64,6 +64,9 @@
     }
   </style>
   <script src="portfolio-highlights.js?v=3" defer></script>
+  <link rel="stylesheet" href="lanyard.css?v=1">
+  <script src="lanyard.js?v=1" defer></script>
+  <link rel="stylesheet" href="dark-theme.css?v=1">
 </head>
 <body data-page="home" id="top">
 <div class="welcome-intro" id="welcome-intro" hidden>
@@ -136,17 +139,28 @@
 <main id="main-content">
 <section class="hero container" id="home">
   <div class="hero-profile">
-    <button type="button" id="portrait-greeting" class="portrait-greeting" aria-label="Illustrated portrait of Shreshta Nagesh">
-      <span class="portrait-frame">
-        <img src="assets/shreshta-portrait.webp" alt="Illustrated portrait of Shreshta Nagesh wearing glasses and a burgundy blazer" width="760" height="760" fetchpriority="high" decoding="async">
-        <span class="portrait-cheek portrait-cheek-left" aria-hidden="true"></span>
-        <span class="portrait-cheek portrait-cheek-right" aria-hidden="true"></span>
-      </span>
-    </button>
+    <div class="badge-stage" id="badge-stage">
+      <div class="badge-rig" id="badge-rig">
+        <div class="badge-lanyard" aria-hidden="true"></div>
+        <div class="badge-clip" aria-hidden="true"></div>
+        <div class="badge-card" id="badge-card">
+          <button type="button" id="portrait-greeting" class="portrait-greeting" aria-label="Illustrated portrait of Shreshta Nagesh">
+            <span class="portrait-frame">
+              <img src="assets/shreshta-portrait.webp" alt="Illustrated portrait of Shreshta Nagesh wearing glasses and a burgundy blazer" width="760" height="760" fetchpriority="high" decoding="async">
+              <span class="portrait-cheek portrait-cheek-left" aria-hidden="true"></span>
+              <span class="portrait-cheek portrait-cheek-right" aria-hidden="true"></span>
+            </span>
+          </button>
+          <div class="badge-identity">
+            <h1 class="badge-name">Shreshta Nagesh<span class="period">.</span></h1>
+            <p class="badge-role">Strategy &amp; Operations Analyst</p>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
   <div class="hero-copy">
     <p class="kicker"><span class="availability-dot"></span> Open to 2027 full-time opportunities</p>
-    <h1>Shreshta Nagesh<span class="period">.</span></h1>
     <p class="hero-statement">Bringing business questions <em>into focus.</em></p>
     <p class="hero-intro">I connect economics, strategy, and financial modeling to understand customers, improve operations, and turn data into commercial decisions.</p>
     <div class="hero-actions">

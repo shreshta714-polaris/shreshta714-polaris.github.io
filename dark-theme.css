@@ -1,0 +1,75 @@
+/* Charcoal and wine — screen-only theme.
+   The original layout, portfolio evidence and light print appearance are preserved. */
+@media screen {
+  :root {
+    color-scheme: dark;
+    --paper:#171617;
+    --ink:#f2eeea;
+    --muted:#c2babc;
+    --accent:#d28aa2;
+    --burgundy:#a34a65;
+    --burgundy-hover:#8b3b55;
+    --rose:#482d39;
+    --rose-light:#35272e;
+    --cream:#242224;
+    --line:#443d40;
+    --card:#242224;
+    --dark:#161416;
+    --surface:#1d1b1d;
+    --surface-raised:#2c292b;
+  }
+  html{background:#101010}
+  body{min-height:100vh;background:#171617;background-image:linear-gradient(145deg,#2b292b 0%,#1b1a1b 44%,#101010 100%);background-attachment:fixed;color:var(--ink)}
+  .site-header{background:#1c1b1aeb;border-color:var(--line)}
+  .skip{background:var(--card);color:var(--ink)}
+  a:focus-visible,button:focus-visible,summary:focus-visible,.model-controls input:focus-visible,.highlight-track:focus-visible,.highlight-card:focus-visible,.portrait-greeting:focus-visible,.project-grid .case-card-link:focus-visible::after{outline-color:#e1a2b4}
+  .hero-copy .kicker{color:var(--muted)}
+  .availability-dot{background:#87c49b;box-shadow:0 0 0 4px #87c49b20}
+  .primary,.filters button[aria-pressed=true],.lab-switch button[aria-pressed="true"],.metric-picker button[aria-pressed="true"],.highlight-arrows button:not(:disabled):hover{background:var(--burgundy);color:#fff;border-color:var(--burgundy)}
+  .primary:hover{background:var(--burgundy-hover);border-color:var(--burgundy-hover)}
+  .secondary,.nav-contact{border-color:var(--accent)}
+  .social-line a,.project-link,.text-link{border-color:#8c596d}
+  .project-link:hover,.text-link:hover{color:#ecc3d0;border-color:#ecc3d0}
+  .proof-strip{background:#211f21;border-color:var(--line)}
+  .work-section,.education-section,.approach-section{background:transparent;border-color:var(--line)}
+  .project-card,.project-visual,.education-card,.analyst-lab,.lab-header,.lab-simulator,.lab-switch,.model-note,.featured-overview,.featured-overview .overview-link,.metric-picker,#lazers .strategy-visual{border-color:var(--line)}
+  .project-card:hover,.highlight-card:hover,.overview-card:hover{border-color:#80586a;box-shadow:0 12px 28px #0004}
+  .filters button{border-color:#5a5055}
+  .filters button:hover,.lab-switch button:hover:not([aria-pressed="true"]),.metric-picker button:hover:not([aria-pressed="true"]){background:#34282e}
+  .image-visual,.image-visual.rose,.image-visual.sand,.highlight-media,.media-tableau{background:#2c292b}
+  .image-visual figcaption,.qualification{color:var(--muted)}
+  .finance-visual,.media-finance{background:linear-gradient(135deg,#40252f,#6c3547)}
+  .strategy-visual,.media-revenue{background:linear-gradient(130deg,#3b2931,#292325)}
+  .strategy-visual .visual-kicker,.strategy-visual .visual-bottom,.strategy-metrics span{color:#ddd0d5}
+  .strategy-metrics>div,.mini-dashboard{background:#252124;border-color:#5d4852}
+  .strategy-visual .visual-bottom{border-color:#624653}
+  .mini-caption{color:#d8c6ce}
+  .mini-dashboard>div i{background:linear-gradient(90deg,#95425f,#ce819b)}
+  .tags span{background:#302a2d;border-color:#494047;color:#ddd5d7}
+  .role-metrics>div,.evidence-stat,.lab-chart,.lab-provenance{background:var(--surface)}
+  .lab-header,.lab-simulator,.lab-switch,.metric-picker{background:var(--surface-raised)}
+  .analyst-lab{box-shadow:0 14px 40px #0003}
+  .lab-bar>div,.chart-track,.diverging-track{background:#443b40}
+  .lab-bar i{background:#9b6276}
+  .lab-bar.highlight i,.chart-track i,.diverging-track .gain{background:linear-gradient(90deg,#9b4c68,#ce819b)}
+  .diverging-track .loss{background:#a49a9c}
+  .diverging-track:before{background:#978d91}
+  .model-results>div.model-result-feature{background:#492c39;border-color:#6f4256}
+  .model-results .model-result-feature strong{color:#f6edef}
+  .capital-stack{background:#56464d}
+  .capital-stack span{color:#f4eeef}
+  .capital-stack span:first-child{background:var(--burgundy);color:white}
+  .featured-overview{background:linear-gradient(135deg,#35282e,#242224)}
+  .highlight-track{scrollbar-color:#80586a transparent}
+  .footer{background:#141214;color:var(--ink);border-top:1px solid var(--line)}
+  .footer .kicker,.footer h2 em{color:var(--accent)}
+  .footer-content p:not(.kicker),.compact-footer-top p,.footer-bottom{color:var(--muted)}
+  .footer-bottom{border-color:var(--line)}
+  .contact-links a,.compact-contact,.footer-name{color:var(--ink)}
+  /* Keep source dashboard images and official company marks unmodified. */
+  @media(max-width:900px){
+    .mobile-dock{background:#a34a65;border-color:#b66a86;box-shadow:0 8px 27px #0007}
+    .mobile-dock>a{color:#fff7f4}
+    .mobile-dock>a[aria-current="page"],.mobile-dock>a[aria-current="location"]{background:#f2eeea;color:#39242e}
+  }
+}
