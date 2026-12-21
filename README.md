@@ -5,7 +5,7 @@ A responsive multi-page static portfolio highlighting strategy, operations, fina
 - Official website: https://shreshta714-polaris.github.io/
 - LLM-friendly index: [llms.txt](llms.txt)
 - Complete Markdown portfolio: [index.md](index.md)
-- Resume: linked from the homepage.
+- Resume: [Current analyst resume (PDF)](Shreshta_Resume_Analyst.pdf), linked directly from the homepage.
 - Interactive analyst case lab: [How I work](https://shreshta714-polaris.github.io/approach.html). Uses documented historical observations, auditable formulas, and illustrative assumptions rather than attributed business results.
 
 ## Pages

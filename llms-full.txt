@@ -1,6 +1,6 @@
 # Shreshta Nagesh
 
-> Analyst combining strategy and operations analytics with financial and quantitative modeling. M.S. in Management, UIUC Gies College of Business, and B.Sc. in Economics.
+> Strategy and operations analyst with experience across aerospace manufacturing, university business research, enrollment operations, and client growth projects. M.S. in Management, UIUC Gies College of Business, and B.Sc. in Economics.
 
 Portfolio: https://shreshta714-polaris.github.io/
 
@@ -11,7 +11,7 @@ Portfolio: https://shreshta714-polaris.github.io/
 - Email: shreshtanag09@gmail.com
 - [LinkedIn](https://www.linkedin.com/in/shreshtanag/)
 - [GitHub](https://github.com/shreshta714-polaris)
-- [Resume (PDF)](https://shreshta714-polaris.github.io/Shreshta_Resume_GA.pdf)
+- [Resume (PDF)](https://shreshta714-polaris.github.io/Shreshta_Resume_Analyst.pdf)
 
 ## Navigate the portfolio
 
@@ -43,7 +43,7 @@ I connect economics, strategy, and financial modeling to understand customers, i
 - Experience evidence from the Zenith Precision dashboard: 204 RFQs, 103 pending responses, 16 wins, and 96% on-time submissions. The pending cohort's actual win probability is unknown.
 - Approach: align on status definitions and queue ownership, validate IDs/dates/statuses, segment by urgency, age, fit and value, assign owners to a pilot cohort, and measure responses, conversions and follow-up timeliness.
 - The interactive model varies the assumed eligible share (0–100%) and assumed win probability (0–50%). Pursued requests = round(103 × eligible share); expected wins = pursued requests × assumed win probability. Results are illustrative, not guaranteed outcomes, actual future wins, revenue or claimed impact.
-- Evidence: [resume](https://shreshta714-polaris.github.io/Shreshta_Resume_GA.pdf), [Zenith experience](https://shreshta714-polaris.github.io/experience.html#zenith-role), and related [Revenue Activation OS](https://github.com/shreshta714-polaris/Revenue-Activation-OS) project.
+- Evidence: [resume](https://shreshta714-polaris.github.io/Shreshta_Resume_Analyst.pdf), [Zenith experience](https://shreshta714-polaris.github.io/experience.html#zenith-role), and related [Revenue Activation OS](https://github.com/shreshta714-polaris/Revenue-Activation-OS) project.
 
 ## Selected work
 
@@ -128,9 +128,10 @@ February – May 2025 · India
 
 ## Skills
 
-- Analytics, BI and engineering: Python (Pandas, NumPy), SQL, Azure SQL, Power BI (DAX), Tableau, Advanced Excel, SAP, ETL pipelines, dimensional modeling, KPI dashboards, statistical analysis, regression, hypothesis testing, econometrics.
-- Strategy, operations and finance: financial modeling, valuation, cash flow forecasting, scenario and sensitivity analysis, FP&A, pricing analysis, competitive intelligence, customer segmentation, go-to-market strategy, CRM / Salesforce.
-- AI and automation: Python ETL automation, automated reconciliation, AI-assisted prototyping, requirements gathering, stakeholder management, Jupyter, ipywidgets, Matplotlib.
+- **Commercial Strategy & Analytics:** Business analysis, Growth strategy, Market sizing, Competitive intelligence, Market research, Customer segmentation, Pricing analysis, Financial modeling, Forecasting, Profitability analysis, Valuation, Cash flow forecasting, FP&A.
+- **Product & Commercialization:** Go-to-market strategy, Product management, Product launch, Commercialization, SaaS, Sales pipeline analysis, Revenue operations, Scenario & sensitivity analysis, SEO, CMS, AEO, CRM / Salesforce.
+- **Data, BI & Enterprise Systems:** Advanced Excel, SQL, Python (Pandas, NumPy), Power BI, DAX, Tableau, Azure SQL, SAP, ETL pipelines, Dimensional modeling, KPI dashboards, Regression analysis, Hypothesis testing, Statistical analysis, Econometrics.
+- **AI, Automation & Collaboration:** Python ETL automation, Data quality checks, Automated reconciliation, Workflow optimization, AI-assisted prototyping, Requirements gathering, Stakeholder management, Root-cause analysis, Jupyter, ipywidgets, Matplotlib.
 
 ## Contact
 
