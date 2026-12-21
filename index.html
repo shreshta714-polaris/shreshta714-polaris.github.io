@@ -48,14 +48,14 @@
     @keyframes welcome-reveal-page{from{opacity:1;visibility:visible}to{opacity:0;visibility:hidden}}
     @media(prefers-reduced-motion:reduce){.welcome-intro{display:none!important}}
   </style>
-  <link rel="stylesheet" href="portfolio-highlights.css?v=1">
-  <script src="portfolio-highlights.js?v=1" defer></script>
+  <link rel="stylesheet" href="portfolio-highlights.css?v=2">
+  <script src="portfolio-highlights.js?v=2" defer></script>
 </head>
 <body data-page="home">
 <div class="welcome-intro" id="welcome-intro" hidden>
   <span class="welcome-brand" aria-hidden="true">Shreshta Nagesh</span>
   <div class="welcome-center" aria-hidden="true">
-    <span class="welcome-greeting" id="welcome-greeting" lang="hi">नमस्ते.</span>
+    <span class="welcome-greeting" id="welcome-greeting" lang="en">Hello.</span>
     <span class="welcome-line"></span>
   </div>
   <button class="welcome-skip" id="welcome-skip" type="button">Skip intro</button>
@@ -69,16 +69,16 @@
     // Never interrupt deep links, repeat visits in the same tab, or reduced-motion users.
     if (reduced || location.hash) { intro.remove(); return; }
     try {
-      if (sessionStorage.getItem('shreshta-welcome-seen-v2')) { intro.remove(); return; }
-      sessionStorage.setItem('shreshta-welcome-seen-v2', '1');
+      if (sessionStorage.getItem('shreshta-welcome-seen-v3')) { intro.remove(); return; }
+      sessionStorage.setItem('shreshta-welcome-seen-v3', '1');
     } catch {
       // If session storage is unavailable, leave navigation immediate.
       intro.remove(); return;
     }
     const word = document.getElementById('welcome-greeting');
     const greetings = [
-      ['नमस्ते.', 'hi'], ['Hello.', 'en'], ['ನಮಸ್ಕಾರ.', 'kn'],
-      ['Hallo.', 'de'], ['Hola.', 'es']
+      ['Hello.', 'en'], ['Hallo.', 'de'], ['ನಮಸ್ಕಾರ.', 'kn'],
+      ['नमस्ते.', 'hi'], ['Hola.', 'es']
     ];
     const timers = [];
     let dismissed = false;
@@ -133,19 +133,20 @@
     </div>
     <div class="social-line"><span>Urbana, Illinois · Open to relocation</span><a href="https://www.linkedin.com/in/shreshtanag/">LinkedIn ↗</a><a href="https://github.com/shreshta714-polaris">GitHub ↗</a></div>
   </div>
-  <aside class="hero-panel" aria-label="Education and areas of expertise">
-    <div class="panel-top"><span>My analytical foundation</span><span aria-hidden="true" class="panel-star">✳</span></div>
-    <div class="hero-degree">
-      <p class="small">GIES COLLEGE OF BUSINESS · UIUC</p>
-      <h2>Management</h2>
-      <p>Master of Science in Management</p>
-      <div class="gpa"><strong>3.87</strong><span> / 4.00 GPA<br>May 2026</span></div>
+  <aside class="hero-profile" aria-label="Illustrated portrait and education">
+    <button type="button" id="portrait-greeting" class="portrait-greeting" aria-label="Say hello to Shreshta's illustrated portrait">
+      <span class="portrait-frame">
+        <img src="assets/shreshta-portrait.webp" alt="Illustrated portrait of Shreshta Nagesh wearing glasses and a burgundy blazer" width="760" height="760" fetchpriority="high" decoding="async">
+        <span class="portrait-cheek portrait-cheek-left" aria-hidden="true"></span>
+        <span class="portrait-cheek portrait-cheek-right" aria-hidden="true"></span>
+      </span>
+      <span class="portrait-hint" aria-live="polite">Tap to say hello <span aria-hidden="true">✳</span></span>
+    </button>
+    <div class="profile-credentials">
+      <div class="profile-credential"><div><span>UIUC · Gies College of Business</span><strong>M.S. in Management</strong><small>May 2026</small></div><div class="profile-gpa"><b>3.87</b><span>/ 4.00 GPA</span></div></div>
+      <div class="profile-credential"><div><span>Dr. B.R. Ambedkar School of Economics</span><strong>B.Sc. in Economics</strong><small>2024</small></div></div>
+      <a href="background.html" class="profile-details">Education &amp; technical skills →</a>
     </div>
-    <div class="hero-degree second">
-      <p class="small">DR. B.R. AMBEDKAR SCHOOL OF ECONOMICS</p>
-      <h2>Economics</h2><p>Bachelor of Science · 2024</p>
-    </div>
-    <div class="panel-areas">Strategy &amp; operations <span>·</span> BI &amp; analytics <span>·</span> Finance</div>
   </aside>
 </section>
 <section class="proof-strip" aria-label="Selected project and experience highlights">

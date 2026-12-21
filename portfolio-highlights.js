@@ -49,3 +49,27 @@
     window.addEventListener('hashchange',revealRole);
   }
 })();
+
+(() => {
+  'use strict';
+  const portrait = document.getElementById('portrait-greeting');
+  if (!portrait) return;
+  const hint = portrait.querySelector('.portrait-hint');
+  let resetTimer;
+  const reset = () => {
+    portrait.classList.remove('is-blushing');
+    hint.innerHTML = 'Tap to say hello <span aria-hidden="true">✳</span>';
+  };
+  portrait.addEventListener('click', () => {
+    clearTimeout(resetTimer);
+    portrait.classList.remove('is-blushing');
+    void portrait.offsetWidth;
+    portrait.classList.add('is-blushing');
+    hint.textContent = 'Hello! Thanks for visiting.';
+    resetTimer = setTimeout(reset, 1850);
+  });
+  window.addEventListener('pagehide', () => {
+    clearTimeout(resetTimer);
+    reset();
+  });
+})();
