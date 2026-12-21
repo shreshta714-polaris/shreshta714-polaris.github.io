@@ -16,6 +16,8 @@ The portfolio covers strategy and operations, business intelligence, finance, an
 ## Website pages
 
 - [Home](https://shreshta714-polaris.github.io/): Portfolio overview and general analyst resume.
+- [Featured project highlights](https://shreshta714-polaris.github.io/#highlights): Four featured project previews with direct case-study links.
+- [Work experience overview](https://shreshta714-polaris.github.io/#career-preview): Concise role summaries and links to complete work experience.
 - [Projects](https://shreshta714-polaris.github.io/projects.html): Selected projects, filters and evidence.
 - [Experience](https://shreshta714-polaris.github.io/experience.html): Research, enrollment operations and business operations analytics.
 - [Education and skills](https://shreshta714-polaris.github.io/background.html): Academic and technical background.

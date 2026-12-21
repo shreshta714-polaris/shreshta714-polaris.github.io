@@ -10,10 +10,10 @@ A responsive multi-page static portfolio highlighting strategy, operations, fina
 
 ## Pages
 
-- `index.html`: concise overview, navigation cards, resume, contact.
+- `index.html`: multilingual first-visit greeting, featured project carousel, expandable career preview, navigation cards, resume, contact.
 - `approach.html`: interactive analyst case lab.
 - `projects.html`: selected projects and category filters.
-- `experience.html`: professional experience.
+- `experience.html`: expandable professional experience entries with direct role anchors.
 - `background.html`: education, skills and areas of interest.
 
 Existing home-page section links redirect to the corresponding pages when JavaScript is available.

@@ -17,6 +17,8 @@ Portfolio: https://shreshta714-polaris.github.io/
 
 - [Home and general analyst resume](https://shreshta714-polaris.github.io/)
 - [Analytical approach and interactive cases](https://shreshta714-polaris.github.io/approach.html)
+- [Featured project highlights](https://shreshta714-polaris.github.io/#highlights)
+- [Work experience overview](https://shreshta714-polaris.github.io/#career-preview)
 - [Projects and evidence](https://shreshta714-polaris.github.io/projects.html)
 - [Professional experience](https://shreshta714-polaris.github.io/experience.html)
 - [Education and skills](https://shreshta714-polaris.github.io/background.html)

@@ -37,7 +37,8 @@
     .welcome-intro{position:fixed;inset:0;z-index:1000;display:grid;grid-template-rows:auto 1fr auto;align-items:center;padding:clamp(22px,5vw,62px);background:radial-gradient(ellipse at 50% 72%,#82465c 0%,#65283f 38%,#452032 100%);color:#fff7ec;overflow:hidden;animation:welcome-reveal-page .38s 2.45s ease both}
     .welcome-brand{font:500 clamp(14px,1.7vw,20px)/1.3 var(--sans,system-ui,sans-serif);letter-spacing:.08em}
     .welcome-center{display:grid;justify-items:center;align-content:center;gap:clamp(17px,3vw,32px);min-width:0}
-    .welcome-greeting{font:400 clamp(56px,12vw,144px)/1.1 var(--serif,Georgia,serif);letter-spacing:-.05em;text-align:center;max-width:100%;overflow-wrap:anywhere;animation:welcome-word .34s cubic-bezier(.22,.7,.35,1) both}
+    .welcome-greeting{font:400 clamp(56px,12vw,144px)/1.1 var(--serif,Georgia,serif);letter-spacing:-.035em;text-align:center;max-width:100%;overflow-wrap:anywhere;animation:welcome-word .34s cubic-bezier(.22,.7,.35,1) both}
+    .welcome-greeting:lang(hi),.welcome-greeting:lang(kn){font-family:"Noto Sans Kannada","Noto Sans Devanagari","Nirmala UI",system-ui,sans-serif;letter-spacing:0;font-size:clamp(42px,10vw,110px);line-height:1.45}
     .welcome-line{display:block;height:2px;width:min(180px,45vw);overflow:hidden;background:#fff7ec35;border-radius:2px}
     .welcome-line::after{content:"";display:block;height:100%;background:#f8d9df;transform-origin:left;animation:welcome-time 2.45s linear both}
     .welcome-skip{justify-self:end;color:#fff7ec;background:transparent;border:1px solid #fff7ec65;border-radius:6px;padding:10px 16px;cursor:pointer;font:600 13px/1.4 var(--sans,system-ui,sans-serif)}
@@ -47,12 +48,14 @@
     @keyframes welcome-reveal-page{from{opacity:1;visibility:visible}to{opacity:0;visibility:hidden}}
     @media(prefers-reduced-motion:reduce){.welcome-intro{display:none!important}}
   </style>
+  <link rel="stylesheet" href="portfolio-highlights.css?v=1">
+  <script src="portfolio-highlights.js?v=1" defer></script>
 </head>
 <body data-page="home">
 <div class="welcome-intro" id="welcome-intro" hidden>
   <span class="welcome-brand" aria-hidden="true">Shreshta Nagesh</span>
   <div class="welcome-center" aria-hidden="true">
-    <span class="welcome-greeting" id="welcome-greeting" lang="en">Hello.</span>
+    <span class="welcome-greeting" id="welcome-greeting" lang="hi">नमस्ते.</span>
     <span class="welcome-line"></span>
   </div>
   <button class="welcome-skip" id="welcome-skip" type="button">Skip intro</button>
@@ -66,16 +69,16 @@
     // Never interrupt deep links, repeat visits in the same tab, or reduced-motion users.
     if (reduced || location.hash) { intro.remove(); return; }
     try {
-      if (sessionStorage.getItem('shreshta-welcome-seen-v1')) { intro.remove(); return; }
-      sessionStorage.setItem('shreshta-welcome-seen-v1', '1');
+      if (sessionStorage.getItem('shreshta-welcome-seen-v2')) { intro.remove(); return; }
+      sessionStorage.setItem('shreshta-welcome-seen-v2', '1');
     } catch {
       // If session storage is unavailable, leave navigation immediate.
       intro.remove(); return;
     }
     const word = document.getElementById('welcome-greeting');
     const greetings = [
-      ['Hello.', 'en'], ['Hola.', 'es'], ['Namaste.', 'hi-Latn'],
-      ['Bonjour.', 'fr'], ['Ciao.', 'it'], ['Welcome.', 'en']
+      ['नमस्ते.', 'hi'], ['Hello.', 'en'], ['ನಮಸ್ಕಾರ.', 'kn'],
+      ['Hallo.', 'de'], ['Hola.', 'es']
     ];
     const timers = [];
     let dismissed = false;
@@ -103,7 +106,7 @@
         word.style.animation = 'none';
         void word.offsetWidth;
         word.style.animation = '';
-      }, (index + 1) * 410));
+      }, (index + 1) * 495));
     });
     intro.hidden = false;
   })();
@@ -153,12 +156,62 @@
     <div><strong>204</strong><span>B2B RFQs analyzed at Zenith</span></div>
   </div>
 </section>
+<section class="section container featured-work" id="highlights" aria-labelledby="highlights-heading">
+  <div class="section-heading"><div><p class="kicker">Selected evidence</p><h2 id="highlights-heading">Highlights.</h2></div><a class="text-link" href="projects.html">All six projects →</a></div>
+  <div class="highlight-carousel" aria-label="Featured projects">
+    <div class="highlight-track" id="highlight-track" tabindex="0" role="region" aria-label="Swipe or scroll to explore featured projects">
+      <a class="highlight-card" href="project-retailpulse.html">
+        <div class="highlight-media"><img src="assets/retailpulse-overview.png" width="1024" height="576" alt="RetailPulse Power BI executive dashboard" loading="lazy"></div>
+        <div class="highlight-body"><p class="project-category">Business intelligence</p><h3>RetailPulse</h3><p>51,290 sales lines reconciled across Python, SQL and Power BI.</p><span class="highlight-link">Explore project <span aria-hidden="true">→</span></span></div>
+      </a>
+      <a class="highlight-card" href="project-revenue.html">
+        <div class="highlight-media media-revenue">
+          <div class="mini-dashboard"><span class="mini-caption">Saved report · Average days in stage</span><div><span>Qualification</span><i style="--bar-width:57.3%"></i><b>27.4d</b></div><div><span>Proposal</span><i style="--bar-width:78.5%"></i><b>37.5d</b></div><div><span>Negotiation</span><i style="--bar-width:100%"></i><b>47.8d</b></div></div>
+        </div><div class="highlight-body"><p class="project-category">Revenue operations</p><h3>Revenue Activation OS</h3><p>Explore pipeline health, stage bottlenecks and recommendations.</p><span class="highlight-link">Explore project <span aria-hidden="true">→</span></span></div>
+      </a>
+      <a class="highlight-card" href="project-aviation.html">
+        <div class="highlight-media media-finance"><div class="mini-finance"><span class="mini-caption">Aircraft acquisition assumptions</span><div class="mini-deals"><div><small>Boeing 737-800</small><strong>$72M</strong></div><div><small>Airbus A320neo</small><strong>$85M</strong></div></div><span class="mini-caption">144-month Excel model</span></div></div>
+        <div class="highlight-body"><p class="project-category">Financial modeling</p><h3>Aircraft Lease Valuation</h3><p>Deal assumptions, leverage, cash flows and scenario analysis.</p><span class="highlight-link">Explore project <span aria-hidden="true">→</span></span></div>
+      </a>
+      <a class="highlight-card" href="project-football.html">
+        <div class="highlight-media media-tableau"><img src="assets/football-dashboard.png" width="662" height="835" alt="Original Tableau football dashboard showing goals, results and rounds" loading="lazy"></div>
+        <div class="highlight-body"><p class="project-category">Visual analytics</p><h3>Football Performance</h3><p>Tableau views of goals, results and competition-stage trends.</p><span class="highlight-link">Explore project <span aria-hidden="true">→</span></span></div>
+      </a>
+    </div>
+    <div class="highlight-controls" hidden><span id="highlight-status" role="status" aria-live="polite">1–3 of 4 projects</span><div class="highlight-arrows"><button type="button" data-highlight-step="-1" aria-label="Previous highlights" aria-controls="highlight-track">←</button><button type="button" data-highlight-step="1" aria-label="Next highlights" aria-controls="highlight-track">→</button></div></div>
+  </div>
+</section>
+<section class="section container career-preview" id="career-preview" aria-labelledby="career-heading">
+  <div class="section-heading"><div><p class="kicker">Career</p><h2 id="career-heading">Work experience.</h2></div><a class="text-link" href="experience.html">Full experience →</a></div>
+  <div class="career-list"><article class="career-role">
+  <div class="career-header">
+    <span class="career-mark" aria-hidden="true">Gies</span>
+    <div class="career-identity"><p class="career-organization">UIUC · Gies College of Business</p><h3>Research Assistant</h3><p class="career-meta">Jun 2026 – Present<span aria-hidden="true"> · </span>Champaign, IL</p></div>
+    <div class="career-metric"><strong>15+</strong><span>interactive analytical tools</span></div>
+  </div>
+  <details class="career-disclosure"><summary>My work</summary><div class="career-work"><p>Created interactive analytical modules and scenario visualizations using Python, Jupyter and NumPy.</p><a class="text-link" href="experience.html#research-role">View role &amp; full evidence →</a></div></details>
+</article>
+<article class="career-role">
+  <div class="career-header">
+    <span class="career-mark" aria-hidden="true">Gies</span>
+    <div class="career-identity"><p class="career-organization">UIUC · Gies College of Business</p><h3>Enrollment Operations &amp; CRM Ambassador</h3><p class="career-meta">Aug 2025 – May 2026<span aria-hidden="true"> · </span>Champaign, IL</p></div>
+    <div class="career-metric"><strong>100+</strong><span>prospects prioritized</span></div>
+  </div>
+  <details class="career-disclosure"><summary>My work</summary><div class="career-work"><p>Structured CRM prioritization and outreach around prospect interest, decision stage and urgency.</p><a class="text-link" href="experience.html#enrollment-role">View role &amp; full evidence →</a></div></details>
+</article>
+<article class="career-role">
+  <div class="career-header">
+    <span class="career-mark zenith-mark" aria-hidden="true">ZP</span>
+    <div class="career-identity"><p class="career-organization">Zenith Precision Pvt. Ltd.</p><h3>Business Operations &amp; Analytics Lead</h3><p class="career-meta">Feb – May 2025<span aria-hidden="true"> · </span>India</p></div>
+    <div class="career-metric"><strong>204</strong><span>B2B RFQs analyzed</span></div>
+  </div>
+  <details class="career-disclosure"><summary>My work</summary><div class="career-work"><p>Built an Excel BI dashboard to analyze RFQ activity, identify pending responses, and segment prospects.</p><a class="text-link" href="experience.html#zenith-role">View role &amp; full evidence →</a></div></details>
+</article></div>
+</section>
 <section class="section container portfolio-overview" aria-labelledby="overview-heading">
-  <div class="section-heading"><div><p class="kicker">Explore the portfolio</p><h2 id="overview-heading">Find what matters to you.</h2></div><p>A closer look at my analytical process, project evidence, experience, and skills.</p></div>
-  <div class="overview-grid">
+  <div class="section-heading"><div><p class="kicker">Explore the portfolio</p><h2 id="overview-heading">Get to know my approach.</h2></div><p>Explore my analytical process, academic background and technical toolkit.</p></div>
+  <div class="overview-grid overview-two">
     <a class="overview-card featured-overview" href="approach.html" id="approach"><div><p class="project-category">Interactive case lab</p><h3>How I think as an analyst</h3><p>Explore my proposed first-month approach and test two business scenarios with adjustable assumptions.</p></div><span class="overview-link">Explore my approach <span aria-hidden="true">→</span></span></a>
-    <a class="overview-card" href="projects.html" id="projects"><div><p class="project-category">Project portfolio</p><h3>Selected projects</h3><p>Six projects across business intelligence, financial modeling, predictive analytics and growth strategy, with supporting evidence.</p></div><span class="overview-link">View projects <span aria-hidden="true">→</span></span></a>
-    <a class="overview-card" href="experience.html" id="experience"><div><p class="project-category">Experience</p><h3>Where I have worked</h3><p>Research, enrollment operations and aerospace business analytics, with methods and historical metrics.</p></div><span class="overview-link">View experience <span aria-hidden="true">→</span></span></a>
     <a class="overview-card" href="background.html" id="education"><div><p class="project-category">Academic &amp; technical background</p><h3>Education and skills</h3><p>My economics and management education, technical toolkit and areas of professional interest.</p></div><span class="overview-link">View background <span aria-hidden="true">→</span></span></a>
   </div>
 </section>
