@@ -52,7 +52,7 @@ Repository: https://github.com/shreshta714-polaris/aviation-lease-financial-mode
 
 Repository: https://github.com/shreshta714-polaris/retailpulse-sales-intelligence
 
-- Built a sales analytics pipeline in Python and Azure SQL that processed 51,290 transaction records; validated $12.64M in sales through SQL reconciliation.
+- Built a sales analytics pipeline in Python and Azure SQL that processed 51,290 transaction records; validated 12.64M in sample sales (source currency unspecified) through SQL reconciliation.
 - Used Power BI and 52 DAX measures to build five dashboards on why high-selling products were not always profitable, how customer segments performed, and where regional profit margins differed.
 
 ### Business Development Analyst: Lazers' Edge (Champaign, IL)

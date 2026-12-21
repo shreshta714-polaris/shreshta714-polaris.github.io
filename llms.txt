@@ -4,15 +4,19 @@
 
 Base URL: https://shreshta714-polaris.github.io/
 
-The portfolio covers strategy and operations, business intelligence, finance, and customer acquisition. Reported project metrics describe the associated case study or model; model forecasts are not realized investment returns, and historical metrics are not claimed time savings. The resumes and project repositories provide further evidence.
+The portfolio covers strategy and operations, business intelligence, finance, and customer acquisition. Reported project metrics describe the associated case study or model; model forecasts are not realized investment returns, and historical metrics are not claimed time savings. The resume and project repositories provide further evidence.
 
-## Portfolio and resumes
+## Portfolio and resume
 
 - [Portfolio in Markdown](index.md): Complete accessible text version of the portfolio, including selected work, experience, education, skills, and contact links.
 - [Text resume](resume.md): Concise professional resume.
 - [Full context](llms-full.txt): Portfolio content in a single machine-readable text file.
 - [General analyst resume (PDF)](Shreshta_Resume_GA.pdf): Strategy, operations, and business analytics.
-- [Finance resume (PDF)](Shreshta_Resume_Finance.pdf): Financial analysis, valuation, and modeling.
+
+## Interactive analyst approach
+
+- [Analyst case lab](https://shreshta714-polaris.github.io/#approach): First-month analyst framework, interactive RetailPulse profitability and B2B RFQ prioritization sensitivity models, investigation steps, direct evidence, and conditional recommendations. Historical findings are separated from hypothetical scenario results; the lab is not a claim of prior business impact.
+- [RetailPulse source evidence](https://github.com/shreshta714-polaris/retailpulse-sales-intelligence/blob/main/docs/business_insights.md): Verified historical sample margin and profitability findings; source currency unspecified.
 
 ## Selected work
 

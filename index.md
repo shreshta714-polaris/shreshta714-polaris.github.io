@@ -12,11 +12,28 @@ Portfolio: https://shreshta714-polaris.github.io/
 - [LinkedIn](https://www.linkedin.com/in/shreshtanag/)
 - [GitHub](https://github.com/shreshta714-polaris)
 - [General analyst resume (PDF)](https://shreshta714-polaris.github.io/Shreshta_Resume_GA.pdf)
-- [Finance resume (PDF)](https://shreshta714-polaris.github.io/Shreshta_Resume_Finance.pdf)
 
 ## About
 
 I connect economics, strategy, and financial modeling to understand customers, improve operations, and turn data into commercial decisions. I use market research, customer insights, Python, SQL, and advanced Excel to analyze funnels, model scenarios, and translate operational and financial data into clear recommendations.
+
+## How I would approach a business problem
+
+[Interactive analyst case lab](https://shreshta714-polaris.github.io/#approach). The first-month framework is a proposed approach: understand stakeholder objectives and metric definitions, validate and reconcile the data, investigate drivers and alternatives, then recommend a prioritized pilot with success metrics.
+
+### Case 1: Retail profitability
+
+- Historical sample observations: 51,290 sales lines; overall profit margin 11.62%; 24.5% of lines have negative profit. Technology margin 14.0%, office supplies 13.7%, and furniture 7.0% (rounded). Furniture sales 4,110,884 and profit 286,782.25380; no currency is specified.
+- Approach: align on profit as the business goal, reconcile Python/SQL/Power BI totals, examine product mix, costs and discount bands, validate hypotheses with business owners, and test a targeted intervention against a comparable baseline. The historical observations do not establish causal effects.
+- The interactive sensitivity model varies assumed margin improvement (0–5 percentage points) and sales change (−20% to +20%). Modeled profit = historical sales × (1 + sales change) × (historical profit / historical sales + margin improvement). It reports modeled margin, profit, profit change, break-even revenue decline and a conditional recommendation. These are assumed scenarios, not forecasts or realized impacts.
+- Public proof: [historical insights and methodology](https://github.com/shreshta714-polaris/retailpulse-sales-intelligence/blob/main/docs/business_insights.md), [Power BI validation](https://github.com/shreshta714-polaris/retailpulse-sales-intelligence/blob/main/docs/powerbi_validation.md), [SQL analytical queries](https://github.com/shreshta714-polaris/retailpulse-sales-intelligence/blob/main/sql/04_analytics_queries.sql).
+
+### Case 2: B2B pipeline prioritization
+
+- Experience evidence from the Zenith Precision dashboard: 204 RFQs, 103 pending responses, 16 wins, and 96% on-time submissions. The pending cohort's actual win probability is unknown.
+- Approach: align on status definitions and queue ownership, validate IDs/dates/statuses, segment by urgency, age, fit and value, assign owners to a pilot cohort, and measure responses, conversions and follow-up timeliness.
+- The interactive model varies the assumed eligible share (0–100%) and assumed win probability (0–50%). Pursued requests = round(103 × eligible share); expected wins = pursued requests × assumed win probability. Results are illustrative, not guaranteed outcomes, actual future wins, revenue or claimed impact.
+- Evidence: [general analyst resume](https://shreshta714-polaris.github.io/Shreshta_Resume_GA.pdf), [Zenith experience](https://shreshta714-polaris.github.io/#zenith-role), and related [Revenue Activation OS](https://github.com/shreshta714-polaris/Revenue-Activation-OS) project.
 
 ## Selected work
 
@@ -31,7 +48,7 @@ I connect economics, strategy, and financial modeling to understand customers, i
 ### RetailPulse: Retail Sales Intelligence
 
 - [Project repository](https://github.com/shreshta714-polaris/retailpulse-sales-intelligence)
-- Built a sales analytics pipeline in Python and Azure SQL that processed 51,290 transaction records; validated $12.64M in sales through SQL reconciliation.
+- Built a sales analytics pipeline in Python and Azure SQL that processed 51,290 transaction records; validated 12.64M in sample sales (source currency unspecified) through SQL reconciliation.
 - Developed five Power BI dashboards with 52 DAX measures, investigating product profitability, customer segment performance, and regional profit margins.
 - [Executive overview screenshot](https://shreshta714-polaris.github.io/assets/retailpulse-overview.png)
 - Skills: Python, Azure SQL, Power BI, DAX, reconciliation.
