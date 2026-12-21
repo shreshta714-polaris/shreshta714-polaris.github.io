@@ -25,3 +25,7 @@ Run `python3 -m http.server 8000` from the root of this repository, then open ht
 ## Deployment
 
 This is a static GitHub Pages site. Keep all site-local URLs relative to the repository root or pointing to the official domain. Update the Markdown portfolio and both LLM-readable files alongside changes to the HTML content. The general analyst PDF is the only publicly linked and deployed PDF resume.
+
+## Project explorer
+
+The Projects gallery links to six dedicated, deep-linkable case study pages. Native charts present published aggregate source findings, with interactive metric selection for RetailPulse and Revenue Activation OS, and clearly labeled illustrative capital-structure arithmetic for aviation. Third-party workbooks and Streamlit are linked rather than claimed to run natively on GitHub Pages. CSS motion respects prefers-reduced-motion.

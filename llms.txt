@@ -25,11 +25,20 @@ The portfolio covers strategy and operations, business intelligence, finance, an
 - [Analyst case lab](https://shreshta714-polaris.github.io/approach.html): First-month analyst framework, interactive RetailPulse profitability and B2B RFQ prioritization sensitivity models, investigation steps, direct evidence, and conditional recommendations. Historical findings are separated from hypothetical scenario results; the lab is not a claim of prior business impact.
 - [RetailPulse source evidence](https://github.com/shreshta714-polaris/retailpulse-sales-intelligence/blob/main/docs/business_insights.md): Verified historical sample margin and profitability findings; source currency unspecified.
 
+## Project case studies
+
+- [RetailPulse: Retail Sales Intelligence](https://shreshta714-polaris.github.io/project-retailpulse.html): From fragmented retail exports to reconciled, decision-ready sales and profitability reporting. Original evidence and project links; project charts and qualifications where available.
+- [Aircraft Lease Cash Flow & Valuation Model](https://shreshta714-polaris.github.io/project-aviation.html): An Excel-based investment model evaluating aircraft acquisition, lease cash flows, leverage and scenario sensitivity. Original evidence and project links; project charts and qualifications where available.
+- [Lazers’ Edge: A clearer digital presence](https://shreshta714-polaris.github.io/project-lazers.html): Competitive research and a customer acquisition roadmap for a local B2B business. Original evidence and project links; project charts and qualifications where available.
+- [Revenue Activation OS](https://shreshta714-polaris.github.io/project-revenue.html): A Python and Streamlit application for exploring pipeline health, bottlenecks and business recommendations. Original evidence and project links; project charts and qualifications where available.
+- [Football Performance Analytics](https://shreshta714-polaris.github.io/project-football.html): A Tableau visualization project for exploring football results, goals over time, and performance by competition stage. Original evidence and project links; project charts and qualifications where available.
+- [HR Promotion Prediction](https://shreshta714-polaris.github.io/project-hr.html): An academic classification study demonstrating logistic regression, evaluation metrics and sensitivity to hypothetical error costs. Original evidence and project links; project charts and qualifications where available.
+
 ## Selected work
 
 - [Aircraft Lease Cash Flow & Valuation Model](https://github.com/shreshta714-polaris/aviation-lease-financial-model): Excel-based 144-month model of aircraft acquisitions, debt structure, and investment scenarios.
 - [RetailPulse: Retail Sales Intelligence](https://github.com/shreshta714-polaris/retailpulse-sales-intelligence): Python, Azure SQL, and Power BI analytics pipeline over 51,290 transaction records.
-- [Lazers' Edge case study](https://shreshta714-polaris.github.io/projects.html#lazers): Competitive research and B2B acquisition recommendations.
+- [Lazers' Edge case study](https://shreshta714-polaris.github.io/project-lazers.html): Competitive research and B2B acquisition recommendations.
 - [Revenue Activation OS](https://github.com/shreshta714-polaris/Revenue-Activation-OS): Pipeline analytics and recommendations.
 - [Football Performance Analytics](https://github.com/shreshta714-polaris/football-performance-analytics): Tableau dashboard for player and team performance.
 - [HR Promotion Prediction](https://github.com/shreshta714-polaris/HR-Promotion-Prediction-Logistic-Regression): Classification model and decision-threshold analysis.

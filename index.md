@@ -45,6 +45,8 @@ I connect economics, strategy, and financial modeling to understand customers, i
 
 ## Selected work
 
+Dedicated project pages: [RetailPulse: Retail Sales Intelligence](https://shreshta714-polaris.github.io/project-retailpulse.html) · [Aircraft Lease Cash Flow & Valuation Model](https://shreshta714-polaris.github.io/project-aviation.html) · [Lazers’ Edge: A clearer digital presence](https://shreshta714-polaris.github.io/project-lazers.html) · [Revenue Activation OS](https://shreshta714-polaris.github.io/project-revenue.html) · [Football Performance Analytics](https://shreshta714-polaris.github.io/project-football.html) · [HR Promotion Prediction](https://shreshta714-polaris.github.io/project-hr.html). The project pages include documented findings, native aggregate charts where supported, original evidence, and source links.
+
 ### Aircraft Lease Cash Flow & Valuation Model
 
 - [Project repository](https://github.com/shreshta714-polaris/aviation-lease-financial-model)
@@ -81,7 +83,7 @@ B2B growth strategy — course consulting project, Champaign, IL.
 ### Football Performance Analytics
 
 - [Project repository](https://github.com/shreshta714-polaris/football-performance-analytics)
-- Interactive Tableau dashboard comparing player and team performance. The repository includes the packaged workbook and dashboard screenshot.
+- Interactive Tableau dashboard exploring football results, goals over time, and competition-stage performance. The repository includes the packaged workbook and dashboard screenshot.
 - Skills: Tableau, data visualization, performance analytics.
 
 ### HR Promotion Prediction

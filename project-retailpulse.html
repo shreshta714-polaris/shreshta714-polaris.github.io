@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RetailPulse: Retail Sales Intelligence | Shreshta Nagesh</title>
+  <meta name="description" content="From fragmented retail exports to reconciled, decision-ready sales and profitability reporting.">
+  <meta name="theme-color" content="#f9f5ee">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://shreshta714-polaris.github.io/project-retailpulse.html">
+  <link rel="describedby" href="llms.txt">
+  <link rel="alternate" type="text/markdown" href="index.md" title="Portfolio as Markdown">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="RetailPulse: Retail Sales Intelligence | Shreshta Nagesh">
+  <meta property="og:description" content="From fragmented retail exports to reconciled, decision-ready sales and profitability reporting.">
+  <meta property="og:url" content="https://shreshta714-polaris.github.io/project-retailpulse.html">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="style.css?v=20261221-5">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%236b2442'/%3E%3Ctext x='20' y='27' text-anchor='middle' font-family='Georgia' font-size='22' fill='white'%3ES%3C/text%3E%3C/svg%3E">
+  <script src="script.js?v=20261221-5" defer></script>
+  <script src="project-explorer.js?v=20261221-5" defer></script>
+</head>
+<body data-page="project-retailpulse">
+<a class="skip" href="#main-content">Skip to content</a>
+<header class="site-header" id="top">
+  <div class="container nav-wrap">
+    <a class="wordmark" href="./" aria-label="Shreshta Nagesh home"><span class="monogram" aria-hidden="true">S</span><span>Shreshta<span class="wordmark-secondary"> Nagesh</span></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav" hidden>Menu <span aria-hidden="true">☰</span></button>
+    <nav id="nav" aria-label="Main navigation"><a href="./">Home</a><a href="approach.html">Approach</a><a href="projects.html" aria-current="page">Projects</a><a href="experience.html">Experience</a><a href="background.html">Education &amp; skills</a><a class="nav-resume" href="./#resumes">Resume</a><a class="nav-contact" href="./#contact">Contact <span aria-hidden="true">↗</span></a></nav>
+  </div>
+</header>
+<main id="main-content">
+<section class="container case-hero">
+  <nav aria-label="Breadcrumb" class="case-breadcrumb"><a href="./">Home</a><span aria-hidden="true">/</span><a href="projects.html">Projects</a><span aria-hidden="true">/</span><span>Case study</span></nav>
+  <p class="kicker">Business intelligence &amp; data engineering</p><h1 class="page-title">RetailPulse: Retail Sales Intelligence</h1>
+  <p class="case-lead">From fragmented retail exports to reconciled, decision-ready sales and profitability reporting.</p><div class="tags case-tags"><span>Python</span><span>Azure SQL</span><span>Power BI</span><span>DAX</span></div>
+  <div class="hero-actions"><a class="button primary" href="projects.html#retailpulse">← All projects</a><a class="button secondary" href="https://github.com/shreshta714-polaris/retailpulse-sales-intelligence">GitHub repository ↗</a></div>
+</section>
+<div class="container case-body">
+<div class="lab-evidence"><div class="evidence-stat"><strong>51,290</strong><span>Validated sales lines</span></div><div class="evidence-stat"><strong>12.64M</strong><span>Sample sales · currency unspecified</span></div><div class="evidence-stat"><strong>11.62%</strong><span>Overall profit margin</span></div></div>
+<section class="case-section"><h2>Business problem</h2><p>Which products and customer segments generate sales and profit, and can the underlying reporting data be trusted? Separate CSV exports, ambiguous product identifiers, and ingestion failures make the answer difficult to validate.</p></section>
+<section class="case-section"><h2>Analytical approach</h2><ol class="case-steps"><li><strong>Prepare and validate</strong><p>Applied Python/Pandas schema and row validation, file checksums, deterministic transformations, and an auditable ingestion manifest.</p></li><li><strong>Reconcile</strong><p>Published to Azure SQL dimensional tables and verified sales and profit totals across the source, transformed batch, SQL, and Power BI.</p></li><li><strong>Investigate and communicate</strong><p>Built five Power BI dashboards and 52 DAX measures to compare profitability, geography, customer segments, and pipeline quality.</p></li></ol></section>
+<section class="case-section"><h2>Explore the analysis</h2><div class="case-chart"><div class="chart-header"><div><h3>Profit margin by category</h3><p>Validated historical sample · choose a metric to compare categories.</p></div><div class="metric-picker" role="group" aria-label="Retail metric" hidden><button data-metric="margin" aria-pressed="true">Margin</button><button data-metric="sales" aria-pressed="false">Sales</button><button data-metric="profit" aria-pressed="false">Profit</button></div></div><div class="chart-lines"><div class="chart-line"><span>Technology</span><span class="chart-track" aria-hidden="true"><i style="width:100.0000%"></i></span><strong>14.0%</strong></div><div class="chart-line"><span>Furniture</span><span class="chart-track" aria-hidden="true"><i style="width:50.0000%"></i></span><strong>7.0%</strong></div><div class="chart-line"><span>Office Supplies</span><span class="chart-track" aria-hidden="true"><i style="width:97.8571%"></i></span><strong>13.7%</strong></div></div><p class="chart-note" id="retail-insight" aria-live="polite">Furniture has the lowest margin, at 7.0%; technology is at 14.0%. The overall margin is 11.62%.</p><p class="chart-note">Source: <a href="https://github.com/shreshta714-polaris/retailpulse-sales-intelligence/blob/main/docs/business_insights.md">validated business insights ↗</a>. Currency is not documented.</p></div><div class="case-chart"><div class="chart-header"><div><h3>Sales share by customer segment</h3><p>Shares of total historical sample sales.</p></div></div><div class="chart-lines"><div class="chart-line"><span>Consumer</span><span class="chart-track" aria-hidden="true"><i style="width:100.0000%"></i></span><strong>51.5%</strong></div><div class="chart-line"><span>Corporate</span><span class="chart-track" aria-hidden="true"><i style="width:58.8350%"></i></span><strong>30.3%</strong></div><div class="chart-line"><span>Home Office</span><span class="chart-track" aria-hidden="true"><i style="width:35.5340%"></i></span><strong>18.3%</strong></div></div><p class="chart-note">Independently rounded percentages. Customer identifiers are not verified CRM identities.</p></div></section>
+<section class="case-section"><h2>Original project evidence</h2><figure class="case-evidence"><a href="assets/retailpulse-overview.png" aria-label="Open full-size dashboard screenshot"><img src="assets/retailpulse-overview.png" alt="Original Power BI executive overview showing sales, profit and breakdowns" loading="lazy"></a><figcaption>Power BI executive overview · source project · <a href="assets/retailpulse-overview.png">Open full-size image ↗</a></figcaption></figure></section>
+<section class="case-section"><h2>Findings & next steps</h2><p>Furniture contributed 4,110,884 in sales but generated only a 7.0% margin. Technology led sales and profit. Negative profit occurred on 12,543 sales lines (24.5%). Investigate product mix, discount patterns and loss-making items before testing any intervention.</p></section>
+<aside class="case-limit"><h2>Context & limitations</h2><p>This is a historical sample, not a real retailer’s reported results or ongoing deployment. The source currency is unspecified; supplier assignments are fictional. Observations do not establish the causes of profit differences.</p></aside>
+<section class="case-section"><h2>Project files & links</h2><div class="case-resources"><a class="case-resource" href="https://github.com/shreshta714-polaris/retailpulse-sales-intelligence"><div><strong>Project repository</strong><p>Full pipeline, SQL and dashboard documentation</p></div><span aria-hidden="true">↗</span></a><a class="case-resource" href="https://github.com/shreshta714-polaris/retailpulse-sales-intelligence/blob/main/docs/business_insights.md"><div><strong>Verified findings</strong><p>Business insights and metric definitions</p></div><span aria-hidden="true">↗</span></a><a class="case-resource" href="approach.html#case-retail"><div><strong>Interactive case lab</strong><p>Try an illustrative margin sensitivity scenario</p></div><span aria-hidden="true">↗</span></a></div></section>
+<section class="case-next"><a class="text-link" href="projects.html">← All projects</a><a class="text-link" href="project-aviation.html">Next project: Aircraft Lease Cash Flow &amp; Valuation Model →</a></section>
+</div>
+</main>
+<footer class="footer compact-footer" id="contact">
+  <div class="container compact-footer-top"><div><a class="footer-name" href="./">Shreshta Nagesh</a><p>Strategy, operations &amp; business analytics</p></div><div class="compact-contact"><a href="./#resumes">Resume</a><a href="mailto:shreshtanag09@gmail.com">Email</a><a href="https://www.linkedin.com/in/shreshtanag/">LinkedIn ↗</a><a href="https://github.com/shreshta714-polaris">GitHub ↗</a></div></div>
+  <div class="container footer-bottom"><span>© <span id="year">2026</span> Shreshta Nagesh</span><div><a href="llms.txt">LLM index</a><a href="llms-full.txt">Full context</a><a href="resume.md">Text resume</a><a href="#top">Back to top ↑</a></div></div>
+</footer>
+</body>
+</html>

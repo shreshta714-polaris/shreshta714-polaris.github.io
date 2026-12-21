@@ -41,6 +41,14 @@
   const status = bar.querySelector('.filter-status');
   bar.hidden = false;
   grid.dataset.filter = 'all';
+  const animateGallery = () => {
+    projects.filter(card => !card.hidden).forEach((card,i) => {
+      card.classList.remove('gallery-enter');
+      void card.offsetWidth;
+      card.style.setProperty('--enter-delay', Math.min(i,5)*45+'ms');
+      card.classList.add('gallery-enter');
+    });
+  };
   const filter = key => {
     let count = 0;
     buttons.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.filter === key)));
@@ -51,8 +59,10 @@
     grid.classList.toggle('filter-active', key !== 'all');
     grid.dataset.filter = key;
     status.textContent = count + (count === 1 ? ' project' : ' projects');
+    animateGallery();
   };
   buttons.forEach(b => b.addEventListener('click', () => filter(b.dataset.filter)));
+  animateGallery();
   window.addEventListener('hashchange', () => {
     const id = location.hash.slice(1);
     if (projects.some(p => p.id === id && p.hidden)) {
