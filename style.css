@@ -199,3 +199,25 @@ body[data-page="background"] .education-section,body[data-page="background"] .sk
 .case-next{border-top:1px solid var(--line);padding-top:22px;display:flex;justify-content:space-between;align-items:start;gap:24px}
 @media(max-width:760px){.case-hero{padding-top:30px}.case-hero .page-title{font-size:clamp(38px,8vw,52px);letter-spacing:-1.6px}.case-steps{grid-template-columns:1fr}.case-body>.lab-evidence{grid-template-columns:1fr;gap:8px}.case-body .evidence-stat{padding:13px 16px}.case-chart{padding:17px 15px}.chart-line{grid-template-columns:1fr 76px;gap:5px 9px}.chart-line>span:first-child{grid-column:1/-1}.chart-line .chart-track{height:17px}.diverging-row{grid-template-columns:31px 1fr 89px;gap:7px}.diverging-row strong{font-size:11px}.roadmap{grid-template-columns:1fr}.case-next{flex-direction:column;gap:10px}}
 @media(prefers-reduced-motion:reduce){.project-grid .project-card.gallery-enter{animation:none}.project-grid .project-card:hover{transform:none}.project-grid .project-card,.chart-track i,.capital-stack span:first-child{transition:none}}
+
+/* Name-only header and floating mobile navigation.
+   Keep five primary pages visible; resume and contact remain available via
+   the homepage actions and every page's footer. */
+.mobile-dock{display:none}
+.wordmark{gap:0}
+.site-header .wordmark{font-size:18px;font-weight:750;letter-spacing:-.55px}
+@media(max-width:900px){
+  .site-header .nav-wrap{min-height:55px;height:55px;flex-wrap:nowrap;align-items:center;justify-content:flex-start;padding-block:0}
+  .site-header .wordmark{font-size:18px;line-height:1.2;letter-spacing:-.5px}
+  .site-header nav.desktop-nav{display:none}
+  .mobile-dock{position:fixed;bottom:calc(10px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);z-index:20;width:min(calc(100% - 22px),620px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px;align-items:center;padding:6px;background:#6b2442;border:1px solid #85485f;border-radius:999px;box-shadow:0 7px 24px #40223435}
+  .mobile-dock>a{min-width:0;display:flex;align-items:center;justify-content:center;border-radius:999px;min-height:44px;padding:8px 3px;color:#fff6f2;white-space:nowrap;text-align:center;font-size:clamp(11px,3.1vw,14px);font-weight:650;line-height:1.2;transition:background .18s,color .18s}
+  .mobile-dock>a[aria-current="page"],.mobile-dock>a[aria-current="location"]{background:#f5e1e8;color:#59213a;font-weight:750}
+  .mobile-dock>a:not([aria-current]):hover{background:#ffffff1c}
+  .mobile-dock>a:focus-visible{outline:2px solid #fff;outline-offset:-2px}
+  body{padding-bottom:calc(83px + env(safe-area-inset-bottom,0px))}
+  html{scroll-padding-top:66px;scroll-padding-bottom:calc(83px + env(safe-area-inset-bottom,0px))}
+}
+@media(max-width:350px){.mobile-dock{width:calc(100% - 16px);padding:5px;gap:1px}.mobile-dock>a{font-size:10.5px;padding-inline:2px}}
+@media(prefers-reduced-motion:reduce){.mobile-dock>a{transition:none}}
+@media print{.mobile-dock{display:none!important}body{padding-bottom:0!important}}

@@ -1,38 +1,4 @@
 (() => {
-  const menuButton = document.querySelector('.menu-toggle');
-  const nav = document.querySelector('#nav');
-  const isMobile = matchMedia('(max-width: 900px)');
-  const closeMenu = () => {
-    if (isMobile.matches) {
-      nav.classList.add('mobile-closed');
-      nav.classList.remove('mobile-open');
-      menuButton.setAttribute('aria-expanded', 'false');
-    }
-  };
-  const syncMenu = () => {
-    menuButton.hidden = !isMobile.matches;
-    nav.classList.remove('mobile-open', 'mobile-closed');
-    menuButton.setAttribute('aria-expanded', 'false');
-    closeMenu();
-  };
-  syncMenu();
-  isMobile.addEventListener('change', syncMenu);
-  menuButton.addEventListener('click', () => {
-    const expanded = menuButton.getAttribute('aria-expanded') === 'true';
-    if (expanded) closeMenu();
-    else {
-      menuButton.setAttribute('aria-expanded', 'true');
-      nav.classList.add('mobile-open');
-      nav.classList.remove('mobile-closed');
-    }
-  });
-  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
-  document.addEventListener('keydown', e => {
-    if (e.key === 'Escape' && menuButton.getAttribute('aria-expanded') === 'true') {
-      closeMenu(); menuButton.focus();
-    }
-  });
-
   const bar = document.querySelector('.filter-bar');
   const grid = document.querySelector('.project-grid');
   if (bar && grid) {

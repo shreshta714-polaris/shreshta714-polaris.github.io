@@ -85,10 +85,10 @@
 .portrait-greeting:active .portrait-frame{transform:scale(.992)}
 .portrait-hint{display:flex;gap:7px;align-items:center;justify-content:center;color:var(--muted);font-size:12px;font-weight:650;line-height:1.5;min-height:19px}
 .portrait-hint span{color:var(--accent);font-size:14px}
-.portrait-cheek{position:absolute;top:46.4%;width:15%;height:8%;border-radius:50%;background:radial-gradient(ellipse,#e9557e 0%,#e76b89c2 38%,#ea6c8500 75%);transform:translate(-50%,-50%);opacity:0;pointer-events:none;mix-blend-mode:multiply}
+.portrait-cheek{position:absolute;top:46.4%;width:12%;height:6%;border-radius:50%;background:radial-gradient(ellipse,#e58b98 0%,#e598a7b3 35%,#e598a700 75%);transform:translate(-50%,-50%);opacity:0;pointer-events:none;mix-blend-mode:multiply}
 .portrait-cheek-left{left:37%}.portrait-cheek-right{left:63%}
 .portrait-greeting.is-blushing .portrait-cheek{animation:portrait-blush 1.8s ease both}
-@keyframes portrait-blush{0%{opacity:0}18%{opacity:.9}65%{opacity:.86}100%{opacity:0}}
+@keyframes portrait-blush{0%{opacity:0}18%{opacity:.5}65%{opacity:.45}100%{opacity:0}}
 .profile-credentials{background:#f8ede9;border:1px solid var(--line);border-radius:11px;padding:15px 17px;display:grid;gap:10px}
 .profile-credential{display:flex;align-items:center;justify-content:space-between;gap:10px;color:var(--muted)}
 .profile-credential+.profile-credential{padding-top:10px;border-top:1px solid var(--line)}
@@ -107,7 +107,7 @@ body[data-page="home"] .hero{grid-template-areas:"portrait" "copy" "facts";gap:2
 .profile-credentials{grid-area:facts}
 .portrait-frame{box-shadow:4px 4px 0 #e8dccc;border-radius:48% 48% 15px 15px}
 }
-@media(prefers-reduced-motion:reduce){.portrait-greeting:active .portrait-frame{transform:none}.portrait-greeting.is-blushing .portrait-cheek{animation:none;opacity:.82}}
+@media(prefers-reduced-motion:reduce){.portrait-greeting:active .portrait-frame{transform:none}.portrait-greeting.is-blushing .portrait-cheek{animation:none;opacity:.45}}
 
 /* Official employer identifiers; preserve original mark proportions and colors. */
 .career-header{grid-template-columns:145px minmax(0,1fr) minmax(118px,200px);gap:19px}
