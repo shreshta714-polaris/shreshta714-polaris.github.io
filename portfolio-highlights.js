@@ -8,9 +8,10 @@
     const next = controls.querySelector('[data-highlight-step="1"]');
     const status = document.getElementById('highlight-status');
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
-    controls.hidden = false;
     const update = () => {
       const limit = Math.max(0, track.scrollWidth - track.clientWidth);
+      controls.hidden = limit <= 3;
+      track.tabIndex = limit > 3 ? 0 : -1;
       prev.disabled = track.scrollLeft <= 3;
       next.disabled = track.scrollLeft >= limit - 3;
       const frame = track.getBoundingClientRect();
@@ -54,18 +55,15 @@
   'use strict';
   const portrait = document.getElementById('portrait-greeting');
   if (!portrait) return;
-  const hint = portrait.querySelector('.portrait-hint');
   let resetTimer;
   const reset = () => {
     portrait.classList.remove('is-blushing');
-    hint.innerHTML = 'Tap to say hello <span aria-hidden="true">✳</span>';
   };
   portrait.addEventListener('click', () => {
     clearTimeout(resetTimer);
     portrait.classList.remove('is-blushing');
     void portrait.offsetWidth;
     portrait.classList.add('is-blushing');
-    hint.textContent = 'Hello! Thanks for visiting.';
     resetTimer = setTimeout(reset, 1850);
   });
   window.addEventListener('pagehide', () => {
