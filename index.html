@@ -49,9 +49,22 @@
     @media(prefers-reduced-motion:reduce){.welcome-intro{display:none!important}}
   </style>
   <link rel="stylesheet" href="portfolio-highlights.css?v=4">
+  <style>
+    /* The portrait and hero heading establish identity; keep only navigation in the desktop header. */
+    body[data-page="home"] .site-header .nav-wrap{justify-content:center}
+    @media(max-width:900px){
+      body[data-page="home"] .site-header{display:none}
+      html:has(body[data-page="home"]){scroll-padding-top:12px}
+    }
+    @media(max-width:760px){
+      body[data-page="home"] .hero{row-gap:19px;padding-top:24px}
+      body[data-page="home"] .hero-copy{display:flex;flex-direction:column}
+      body[data-page="home"] .hero h1{order:-1;text-align:center;align-self:center;margin-bottom:20px}
+    }
+  </style>
   <script src="portfolio-highlights.js?v=2" defer></script>
 </head>
-<body data-page="home">
+<body data-page="home" id="top">
 <div class="welcome-intro" id="welcome-intro" hidden>
   <span class="welcome-brand" aria-hidden="true">Shreshta Nagesh</span>
   <div class="welcome-center" aria-hidden="true">
@@ -113,9 +126,8 @@
 </script>
 
 <a class="skip" href="#main-content">Skip to content</a>
-<header class="site-header" id="top">
+<header class="site-header">
   <div class="container nav-wrap">
-    <a class="wordmark" href="./" aria-label="Shreshta Nagesh home"><span>Shreshta<span class="wordmark-secondary"> Nagesh</span></span></a>
     <nav id="nav" class="desktop-nav" aria-label="Main navigation"><a href="./" aria-current="page">Home</a><a href="approach.html">Approach</a><a href="projects.html">Projects</a><a href="experience.html">Experience</a><a href="background.html">Education &amp; skills</a><a class="nav-resume" href="./#resumes">Resume</a><a class="nav-contact" href="./#contact">Contact <span aria-hidden="true">↗</span></a></nav>
   </div>
 </header>
