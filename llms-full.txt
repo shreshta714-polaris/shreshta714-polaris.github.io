@@ -13,13 +13,21 @@ Portfolio: https://shreshta714-polaris.github.io/
 - [GitHub](https://github.com/shreshta714-polaris)
 - [General analyst resume (PDF)](https://shreshta714-polaris.github.io/Shreshta_Resume_GA.pdf)
 
+## Navigate the portfolio
+
+- [Home and general analyst resume](https://shreshta714-polaris.github.io/)
+- [Analytical approach and interactive cases](https://shreshta714-polaris.github.io/approach.html)
+- [Projects and evidence](https://shreshta714-polaris.github.io/projects.html)
+- [Professional experience](https://shreshta714-polaris.github.io/experience.html)
+- [Education and skills](https://shreshta714-polaris.github.io/background.html)
+
 ## About
 
 I connect economics, strategy, and financial modeling to understand customers, improve operations, and turn data into commercial decisions. I use market research, customer insights, Python, SQL, and advanced Excel to analyze funnels, model scenarios, and translate operational and financial data into clear recommendations.
 
 ## How I would approach a business problem
 
-[Interactive analyst case lab](https://shreshta714-polaris.github.io/#approach). The first-month framework is a proposed approach: understand stakeholder objectives and metric definitions, validate and reconcile the data, investigate drivers and alternatives, then recommend a prioritized pilot with success metrics.
+[Interactive analyst case lab](https://shreshta714-polaris.github.io/approach.html). The first-month framework is a proposed approach: understand stakeholder objectives and metric definitions, validate and reconcile the data, investigate drivers and alternatives, then recommend a prioritized pilot with success metrics.
 
 ### Case 1: Retail profitability
 
@@ -33,7 +41,7 @@ I connect economics, strategy, and financial modeling to understand customers, i
 - Experience evidence from the Zenith Precision dashboard: 204 RFQs, 103 pending responses, 16 wins, and 96% on-time submissions. The pending cohort's actual win probability is unknown.
 - Approach: align on status definitions and queue ownership, validate IDs/dates/statuses, segment by urgency, age, fit and value, assign owners to a pilot cohort, and measure responses, conversions and follow-up timeliness.
 - The interactive model varies the assumed eligible share (0–100%) and assumed win probability (0–50%). Pursued requests = round(103 × eligible share); expected wins = pursued requests × assumed win probability. Results are illustrative, not guaranteed outcomes, actual future wins, revenue or claimed impact.
-- Evidence: [general analyst resume](https://shreshta714-polaris.github.io/Shreshta_Resume_GA.pdf), [Zenith experience](https://shreshta714-polaris.github.io/#zenith-role), and related [Revenue Activation OS](https://github.com/shreshta714-polaris/Revenue-Activation-OS) project.
+- Evidence: [general analyst resume](https://shreshta714-polaris.github.io/Shreshta_Resume_GA.pdf), [Zenith experience](https://shreshta714-polaris.github.io/experience.html#zenith-role), and related [Revenue Activation OS](https://github.com/shreshta714-polaris/Revenue-Activation-OS) project.
 
 ## Selected work
 

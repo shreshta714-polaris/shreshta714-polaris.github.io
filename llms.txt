@@ -13,16 +13,23 @@ The portfolio covers strategy and operations, business intelligence, finance, an
 - [Full context](llms-full.txt): Portfolio content in a single machine-readable text file.
 - [General analyst resume (PDF)](Shreshta_Resume_GA.pdf): Strategy, operations, and business analytics.
 
+## Website pages
+
+- [Home](https://shreshta714-polaris.github.io/): Portfolio overview and general analyst resume.
+- [Projects](https://shreshta714-polaris.github.io/projects.html): Selected projects, filters and evidence.
+- [Experience](https://shreshta714-polaris.github.io/experience.html): Research, enrollment operations and business operations analytics.
+- [Education and skills](https://shreshta714-polaris.github.io/background.html): Academic and technical background.
+
 ## Interactive analyst approach
 
-- [Analyst case lab](https://shreshta714-polaris.github.io/#approach): First-month analyst framework, interactive RetailPulse profitability and B2B RFQ prioritization sensitivity models, investigation steps, direct evidence, and conditional recommendations. Historical findings are separated from hypothetical scenario results; the lab is not a claim of prior business impact.
+- [Analyst case lab](https://shreshta714-polaris.github.io/approach.html): First-month analyst framework, interactive RetailPulse profitability and B2B RFQ prioritization sensitivity models, investigation steps, direct evidence, and conditional recommendations. Historical findings are separated from hypothetical scenario results; the lab is not a claim of prior business impact.
 - [RetailPulse source evidence](https://github.com/shreshta714-polaris/retailpulse-sales-intelligence/blob/main/docs/business_insights.md): Verified historical sample margin and profitability findings; source currency unspecified.
 
 ## Selected work
 
 - [Aircraft Lease Cash Flow & Valuation Model](https://github.com/shreshta714-polaris/aviation-lease-financial-model): Excel-based 144-month model of aircraft acquisitions, debt structure, and investment scenarios.
 - [RetailPulse: Retail Sales Intelligence](https://github.com/shreshta714-polaris/retailpulse-sales-intelligence): Python, Azure SQL, and Power BI analytics pipeline over 51,290 transaction records.
-- [Lazers' Edge case study](https://shreshta714-polaris.github.io/#lazers): Competitive research and B2B acquisition recommendations.
+- [Lazers' Edge case study](https://shreshta714-polaris.github.io/projects.html#lazers): Competitive research and B2B acquisition recommendations.
 - [Revenue Activation OS](https://github.com/shreshta714-polaris/Revenue-Activation-OS): Pipeline analytics and recommendations.
 - [Football Performance Analytics](https://github.com/shreshta714-polaris/football-performance-analytics): Tableau dashboard for player and team performance.
 - [HR Promotion Prediction](https://github.com/shreshta714-polaris/HR-Promotion-Prediction-Logistic-Regression): Classification model and decision-threshold analysis.

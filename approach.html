@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Analytical Approach | Shreshta Nagesh</title>
+  <meta name="description" content="Interactive analyst case lab: first-month framework, retail profitability and B2B RFQ prioritization sensitivity models, with documented evidence and illustrative assumptions.">
+  <meta name="theme-color" content="#f9f5ee">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://shreshta714-polaris.github.io/approach.html">
+  <link rel="describedby" href="llms.txt">
+  <link rel="alternate" type="text/markdown" href="index.md" title="Portfolio as Markdown">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Analytical Approach | Shreshta Nagesh">
+  <meta property="og:description" content="Interactive analyst case lab: first-month framework, retail profitability and B2B RFQ prioritization sensitivity models, with documented evidence and illustrative assumptions.">
+  <meta property="og:url" content="https://shreshta714-polaris.github.io/approach.html">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="style.css?v=20261221-4">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%236b2442'/%3E%3Ctext x='20' y='27' text-anchor='middle' font-family='Georgia' font-size='22' fill='white'%3ES%3C/text%3E%3C/svg%3E">
+  <script src="script.js?v=20261221-4" defer></script>
+</head>
+<body data-page="approach">
+<a class="skip" href="#main-content">Skip to content</a>
+<header class="site-header" id="top">
+  <div class="container nav-wrap">
+    <a class="wordmark" href="./" aria-label="Shreshta Nagesh home"><span class="monogram" aria-hidden="true">S</span><span>Shreshta<span class="wordmark-secondary"> Nagesh</span></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav" hidden>Menu <span aria-hidden="true">☰</span></button>
+    <nav id="nav" aria-label="Main navigation"><a href="./">Home</a><a href="approach.html" aria-current="page">Approach</a><a href="projects.html">Projects</a><a href="experience.html">Experience</a><a href="background.html">Education &amp; skills</a><a class="nav-resume" href="./#resumes">Resume</a><a class="nav-contact" href="./#contact">Contact <span aria-hidden="true">↗</span></a></nav>
+  </div>
+</header>
+<main id="main-content">
+<section class="section approach-section" id="approach" aria-labelledby="approach-heading">
+  <div class="container">
+    <div class="section-heading"><div><p class="kicker">How I work</p><h1 id="approach-heading" class="page-title">From question to <em>decision.</em></h1></div><p>A new analyst needs to understand the business before building a dashboard. Explore how I would frame a problem, test it against data, and turn the findings into an action plan.</p></div>
+    <div class="analyst-flow" aria-label="Proposed first-month approach">
+      <article><span>Week 1</span><h3>Understand</h3><p>Meet business owners. Align on the decision, definition of success, and available data.</p></article>
+      <article><span>Week 2</span><h3>Validate</h3><p>Audit the data, reconcile KPIs, and agree on a trustworthy baseline.</p></article>
+      <article><span>Week 3</span><h3>Investigate</h3><p>Segment the problem, compare alternatives, and test the key assumptions.</p></article>
+      <article><span>Week 4</span><h3>Recommend</h3><p>Present a prioritized action, pilot design, success metric, and measurement plan.</p></article>
+    </div>
+    <div class="analyst-lab">
+      <div class="lab-header">
+        <div><h3>Inside an analyst’s case</h3><p>Use the evidence, then adjust the assumptions to see how the decision changes.</p></div>
+        <div class="lab-switch" role="group" aria-label="Choose analyst case" hidden>
+          <button type="button" data-case="retail" aria-controls="case-retail" aria-pressed="true">Retail profitability</button>
+          <button type="button" data-case="pipeline" aria-controls="case-pipeline" aria-pressed="false">B2B pipeline</button>
+        </div>
+      </div>
+      <article class="lab-case" id="case-retail" data-lab-case="retail" aria-labelledby="retail-question">
+        <div class="lab-brief">
+          <div><p class="project-category">RetailPulse · historical sample data</p><h4 id="retail-question">Sales look healthy. Why is profitability uneven?</h4><p>Furniture accounts for substantial sales, yet trails the other categories on margin. The decision is where to investigate and which change to test — not to assume discounts are the cause.</p></div>
+          <a class="project-link" href="https://github.com/shreshta714-polaris/retailpulse-sales-intelligence/blob/main/docs/business_insights.md">Inspect the data &amp; methodology <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="lab-evidence">
+          <div class="evidence-stat"><strong>51,290</strong><span>Validated sales lines</span></div>
+          <div class="evidence-stat"><strong>11.62%</strong><span>Overall profit margin</span></div>
+          <div class="evidence-stat"><strong>24.5%</strong><span>Sales lines with negative profit</span></div>
+        </div>
+        <div class="lab-grid">
+          <div class="lab-investigation">
+            <h5>Follow the investigation</h5>
+            <div class="lab-steps">
+              <details name="retail-investigation" open><summary>Frame the problem</summary><p>Agree with the commercial and finance teams that profit, not revenue alone, is the goal. Define margin as profit divided by sales and compare like-for-like periods.</p></details>
+              <details name="retail-investigation"><summary>Check the source</summary><p>Follow Python validation, dimensional SQL, and Power BI totals. Check product identifiers, accepted rows, duplicates, and reconciliation before trusting the metric.</p><a href="https://github.com/shreshta714-polaris/retailpulse-sales-intelligence/blob/main/docs/powerbi_validation.md">View dashboard validation evidence ↗</a></details>
+              <details name="retail-investigation"><summary>Diagnose the gap</summary><p>Compare categories, subcategories, products, discount bands, and segments. Furniture’s margin is about 7.0%; technology’s is 14.0%. Treat pricing and mix as hypotheses, not established causes.</p><a href="https://github.com/shreshta714-polaris/retailpulse-sales-intelligence/blob/main/sql/04_analytics_queries.sql">View SQL analytical queries ↗</a></details>
+              <details name="retail-investigation"><summary>Test and recommend an action</summary><p>Investigate loss-making furniture products, verify costs and promotions with owners, then pilot a targeted pricing or mix change. Compare incremental profit against a matched baseline and guard against lost sales. Scale only if the evidence supports it.</p></details>
+            </div>
+            <div class="lab-chart" aria-label="Historical sample profit margins by category">
+              <h5>Category margins</h5>
+              <div class="lab-bar"><span>Technology</span><div><i style="width:93.33%"></i></div><b>14.0%</b></div>
+              <div class="lab-bar"><span>Office supplies</span><div><i style="width:91.33%"></i></div><b>13.7%</b></div>
+              <div class="lab-bar highlight"><span>Furniture</span><div><i style="width:46.67%"></i></div><b>7.0%</b></div>
+              <p>Observed category margins, rounded to one decimal place.</p>
+            </div>
+          </div>
+          <div class="lab-simulator" aria-labelledby="retail-model-title">
+            <p class="project-category">What-if model · illustrative</p>
+            <h5 id="retail-model-title">Could a margin improvement offset a revenue decline?</h5>
+            <p class="model-intro">Starting with the documented furniture sample: sales 4,110,884; profit 286,782.25. Currency was not specified in the dataset.</p>
+            <div class="model-controls" hidden>
+              <label for="margin-lift">Assumed margin improvement <output id="margin-lift-value" for="margin-lift">+1.0 pp</output></label>
+              <input id="margin-lift" type="range" min="0" max="5" step="0.5" value="1">
+              <div class="range-labels"><span>0 pp</span><span>+5 pp</span></div>
+              <label for="sales-change">Assumed sales change <output id="sales-change-value" for="sales-change">−5%</output></label>
+              <input id="sales-change" type="range" min="-20" max="20" step="1" value="-5">
+              <div class="range-labels"><span>−20%</span><span>+20%</span></div>
+              <button type="button" class="model-reset" data-reset="retail">Reset assumptions</button>
+            </div>
+            <div class="model-results" aria-live="polite" aria-atomic="true">
+              <div><span>Modeled profit margin</span><strong id="retail-margin">8.0%</strong></div>
+              <div><span>Modeled profit</span><strong id="retail-profit">311,497</strong></div>
+              <div class="model-result-feature"><span>Profit change vs. baseline</span><strong id="retail-delta">+24,714</strong><small id="retail-break-even">Break-even sales decline: 12.5%</small></div>
+              <p class="model-recommendation" id="retail-recommendation">This scenario improves modeled profit. Validate the assumptions with a limited pilot and track margin, sales, and incremental profit.</p>
+            </div>
+            <p class="model-note">Scenario profit = historical sales × (1 + assumed sales change) × (historical margin + assumed margin improvement). The model is a sensitivity exercise, not a prediction or measured business impact.</p>
+          </div>
+        </div>
+      </article>
+      <article class="lab-case" id="case-pipeline" data-lab-case="pipeline" aria-labelledby="pipeline-question">
+        <div class="lab-brief">
+          <div><p class="project-category">Zenith Precision · experience evidence</p><h4 id="pipeline-question">How can a sales team prioritize pending requests?</h4><p>When RFQs are spread across teams, a backlog is not a single problem. First distinguish viable opportunities, ownership, stage, and age — then design an outreach test.</p></div>
+          <a class="project-link" href="experience.html#zenith-role">See the experience and resume evidence <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="lab-evidence">
+          <div class="evidence-stat"><strong>204</strong><span>RFQs in the historical dashboard</span></div>
+          <div class="evidence-stat"><strong>103</strong><span>Pending responses</span></div>
+          <div class="evidence-stat"><strong>96%</strong><span>On-time submissions (historical)</span></div>
+        </div>
+        <div class="lab-grid">
+          <div class="lab-investigation">
+            <h5>Follow the investigation</h5>
+            <div class="lab-steps">
+              <details name="pipeline-investigation" open><summary>Frame the problem</summary><p>Ask sales and operations what “pending” means, whether the request has been quoted, and which action belongs to whom. Define an eligible opportunity and a realistic review window.</p></details>
+              <details name="pipeline-investigation"><summary>Validate the pipeline</summary><p>Deduplicate RFQ IDs, check the dates and statuses, and confirm the reconciliation with the account owners. The historical dashboard reported 204 RFQs, 103 pending responses and 16 wins; those counts do not establish the pending cohort’s win probability.</p></details>
+              <details name="pipeline-investigation"><summary>Prioritize the opportunity</summary><p>Segment by urgency, quote age, product fit, and customer value. Use the existing three-tier prioritization idea to identify an auditable follow-up queue; avoid spending time on expired or duplicated requests.</p><a href="https://github.com/shreshta714-polaris/Revenue-Activation-OS">Explore public pipeline analytics project ↗</a></details>
+              <details name="pipeline-investigation"><summary>Pilot and measure</summary><p>Assign an owner and next step to a manageable eligible cohort. Track response rate, quote-to-PO conversion, time to follow-up, and capacity against a comparable cohort. Report results and revise prioritization.</p></details>
+            </div>
+            <div class="lab-chart"><h5>Historical queue size</h5><div class="lab-bar highlight"><span>Pending</span><div><i style="width:50.49%"></i></div><b>103</b></div><div class="lab-bar"><span>Other statuses</span><div><i style="width:49.51%"></i></div><b>101</b></div><p>103 of 204 RFQs were pending. The remaining count is not a closed/lost classification.</p></div>
+          </div>
+          <div class="lab-simulator" aria-labelledby="pipeline-model-title">
+            <p class="project-category">What-if model · illustrative</p>
+            <h5 id="pipeline-model-title">How large should the follow-up pilot be?</h5>
+            <p class="model-intro">Start from the historical count of 103 pending requests. Change eligibility and the assumed probability of a win among those pursued.</p>
+            <div class="model-controls" hidden>
+              <label for="pipeline-eligible">Assumed eligible share <output id="pipeline-eligible-value" for="pipeline-eligible">50%</output></label>
+              <input id="pipeline-eligible" type="range" min="0" max="100" step="5" value="50">
+              <div class="range-labels"><span>0%</span><span>100%</span></div>
+              <label for="pipeline-conversion">Assumed win probability <output id="pipeline-conversion-value" for="pipeline-conversion">15%</output></label>
+              <input id="pipeline-conversion" type="range" min="0" max="50" step="1" value="15">
+              <div class="range-labels"><span>0%</span><span>50%</span></div>
+              <button type="button" class="model-reset" data-reset="pipeline">Reset assumptions</button>
+            </div>
+            <div class="model-results" aria-live="polite" aria-atomic="true">
+              <div><span>Requests to pursue</span><strong id="pipeline-pursue">52</strong></div>
+              <div><span>Remaining to review</span><strong id="pipeline-remaining">51</strong></div>
+              <div class="model-result-feature"><span>Modeled expected wins</span><strong id="pipeline-wins">7.8</strong><small>Expected count, not a guaranteed outcome.</small></div>
+              <p class="model-recommendation" id="pipeline-recommendation">Start with a capacity-sized batch; assign owners and measure responses and conversions before expanding.</p>
+            </div>
+            <p class="model-note">Modeled expected wins = rounded eligible requests × assumed win probability. No cohort conversion data is available here; neither the assumptions nor the output represent actual future wins or revenue.</p>
+          </div>
+        </div>
+      </article>
+      <p class="lab-provenance">The historical observations are sourced from the public project documentation and resume. The proposed approach and live models are portfolio demonstrations, not claims of actions taken or business results achieved.</p>
+    </div>
+  </div>
+</section><section class="container page-next"><div><p>See the project work behind the approach.</p><a class="button secondary" href="projects.html">Explore selected projects <span aria-hidden="true">→</span></a></div><a class="text-link" href="./">Back to overview</a></section>
+</main>
+<footer class="footer compact-footer" id="contact">
+  <div class="container compact-footer-top"><div><a class="footer-name" href="./">Shreshta Nagesh</a><p>Strategy, operations &amp; business analytics</p></div><div class="compact-contact"><a href="./#resumes">Resume</a><a href="mailto:shreshtanag09@gmail.com">Email</a><a href="https://www.linkedin.com/in/shreshtanag/">LinkedIn ↗</a><a href="https://github.com/shreshta714-polaris">GitHub ↗</a></div></div>
+  <div class="container footer-bottom"><span>© <span id="year">2026</span> Shreshta Nagesh</span><div><a href="llms.txt">LLM index</a><a href="llms-full.txt">Full context</a><a href="resume.md">Text resume</a><a href="#top">Back to top ↑</a></div></div>
+</footer>
+</body>
+</html>

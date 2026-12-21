@@ -1,12 +1,22 @@
 # Shreshta Nagesh | Portfolio
 
-A responsive static portfolio highlighting strategy, operations, financial modeling, business intelligence, and customer acquisition.
+A responsive multi-page static portfolio highlighting strategy, operations, financial modeling, business intelligence, and customer acquisition.
 
 - Official website: https://shreshta714-polaris.github.io/
 - LLM-friendly index: [llms.txt](llms.txt)
 - Complete Markdown portfolio: [index.md](index.md)
 - General analyst resume: linked from the homepage.
-- Interactive analyst case lab: [How I work](https://shreshta714-polaris.github.io/#approach). Uses documented historical observations, auditable formulas, and illustrative assumptions rather than attributed business results.
+- Interactive analyst case lab: [How I work](https://shreshta714-polaris.github.io/approach.html). Uses documented historical observations, auditable formulas, and illustrative assumptions rather than attributed business results.
+
+## Pages
+
+- `index.html`: concise overview, navigation cards, resume, contact.
+- `approach.html`: interactive analyst case lab.
+- `projects.html`: selected projects and category filters.
+- `experience.html`: professional experience.
+- `background.html`: education, skills and areas of interest.
+
+Existing home-page section links redirect to the corresponding pages when JavaScript is available.
 
 ## Preview locally
 

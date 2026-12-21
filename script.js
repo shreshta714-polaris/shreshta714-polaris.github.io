@@ -1,7 +1,7 @@
 (() => {
   const menuButton = document.querySelector('.menu-toggle');
   const nav = document.querySelector('#nav');
-  const isMobile = matchMedia('(max-width: 760px)');
+  const isMobile = matchMedia('(max-width: 900px)');
   const closeMenu = () => {
     if (isMobile.matches) {
       nav.classList.add('mobile-closed');
@@ -34,8 +34,9 @@
   });
 
   const bar = document.querySelector('.filter-bar');
-  const buttons = [...bar.querySelectorAll('[data-filter]')];
   const grid = document.querySelector('.project-grid');
+  if (bar && grid) {
+  const buttons = [...bar.querySelectorAll('[data-filter]')];
   const projects = [...grid.querySelectorAll('[data-category]')];
   const status = bar.querySelector('.filter-status');
   bar.hidden = false;
@@ -59,7 +60,30 @@
       document.getElementById(id).scrollIntoView();
     }
   });
-  document.querySelector('#year').textContent = new Date().getFullYear();
+  }
+  const year = document.querySelector('#year');
+  if (year) year.textContent = new Date().getFullYear();
+
+  // Redirect legacy one-page links without breaking existing shares or LLM references.
+  if (document.body.dataset.page === 'home') {
+    const legacyRoutes = {
+      approach: 'approach.html', projects: 'projects.html',
+      experience: 'experience.html', education: 'background.html#education',
+      skills: 'background.html#skills', about: 'background.html#about',
+      'case-retail': 'approach.html#case-retail',
+      'case-pipeline': 'approach.html#case-pipeline',
+      'aircraft-lease': 'projects.html#aircraft-lease',
+      retailpulse: 'projects.html#retailpulse', lazers: 'projects.html#lazers',
+      revenue: 'projects.html#revenue', football: 'projects.html#football',
+      'hr-promotion': 'projects.html#hr-promotion', 'zenith-role': 'experience.html#zenith-role'
+    };
+    const routeLegacyHash = () => {
+      const hash = location.hash.slice(1);
+      if (Object.prototype.hasOwnProperty.call(legacyRoutes, hash)) location.replace(legacyRoutes[hash]);
+    };
+    routeLegacyHash();
+    window.addEventListener('hashchange', routeLegacyHash);
+  }
 })();
 
 /* Two transparent sensitivity models; no live forecasting or external API. */
@@ -76,7 +100,9 @@
   lab.querySelector('.lab-switch').hidden = false;
   switches.forEach(button => button.addEventListener('click', () => selectCase(button.dataset.case)));
   lab.querySelectorAll('.model-controls').forEach(controls => { controls.hidden = false; });
-  selectCase('retail');
+  const selectLinkedCase = () => { selectCase(location.hash === '#case-pipeline' ? 'pipeline' : 'retail'); };
+  selectLinkedCase();
+  window.addEventListener('hashchange', selectLinkedCase);
 
   const rounded = n => Math.round(n).toLocaleString('en-US');
   const signed = (n, digits = 0) => (Math.abs(n) < 0.0000001 ? '' : n > 0 ? '+' : '−') +
