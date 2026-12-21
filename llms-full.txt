@@ -11,11 +11,11 @@ Portfolio: https://shreshta714-polaris.github.io/
 - Email: shreshtanag09@gmail.com
 - [LinkedIn](https://www.linkedin.com/in/shreshtanag/)
 - [GitHub](https://github.com/shreshta714-polaris)
-- [General analyst resume (PDF)](https://shreshta714-polaris.github.io/Shreshta_Resume_GA.pdf)
+- [Resume (PDF)](https://shreshta714-polaris.github.io/Shreshta_Resume_GA.pdf)
 
 ## Navigate the portfolio
 
-- [Home and general analyst resume](https://shreshta714-polaris.github.io/)
+- [Home and resume](https://shreshta714-polaris.github.io/)
 - [Analytical approach and interactive cases](https://shreshta714-polaris.github.io/approach.html)
 - [Featured project highlights](https://shreshta714-polaris.github.io/#highlights)
 - [Work experience overview](https://shreshta714-polaris.github.io/#career-preview)
@@ -43,7 +43,7 @@ I connect economics, strategy, and financial modeling to understand customers, i
 - Experience evidence from the Zenith Precision dashboard: 204 RFQs, 103 pending responses, 16 wins, and 96% on-time submissions. The pending cohort's actual win probability is unknown.
 - Approach: align on status definitions and queue ownership, validate IDs/dates/statuses, segment by urgency, age, fit and value, assign owners to a pilot cohort, and measure responses, conversions and follow-up timeliness.
 - The interactive model varies the assumed eligible share (0–100%) and assumed win probability (0–50%). Pursued requests = round(103 × eligible share); expected wins = pursued requests × assumed win probability. Results are illustrative, not guaranteed outcomes, actual future wins, revenue or claimed impact.
-- Evidence: [general analyst resume](https://shreshta714-polaris.github.io/Shreshta_Resume_GA.pdf), [Zenith experience](https://shreshta714-polaris.github.io/experience.html#zenith-role), and related [Revenue Activation OS](https://github.com/shreshta714-polaris/Revenue-Activation-OS) project.
+- Evidence: [resume](https://shreshta714-polaris.github.io/Shreshta_Resume_GA.pdf), [Zenith experience](https://shreshta714-polaris.github.io/experience.html#zenith-role), and related [Revenue Activation OS](https://github.com/shreshta714-polaris/Revenue-Activation-OS) project.
 
 ## Selected work
 

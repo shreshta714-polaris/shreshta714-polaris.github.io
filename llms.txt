@@ -9,14 +9,14 @@ The portfolio covers strategy and operations, business intelligence, finance, an
 ## Portfolio and resume
 
 - [Portfolio in Markdown](index.md): Complete accessible text version of the portfolio, including selected work, experience, education, skills, and contact links.
-- [Text resume](resume.md): Concise professional resume.
+- [Text resume](resume.md): Machine-readable text representation of the same resume.
 - [Full context](llms-full.txt): Portfolio content in a single machine-readable text file.
-- [General analyst resume (PDF)](Shreshta_Resume_GA.pdf): Strategy, operations, and business analytics.
+- [Resume (PDF)](Shreshta_Resume_GA.pdf): Strategy, operations, and business analytics.
 
 ## Website pages
 
-- [Home](https://shreshta714-polaris.github.io/): Portfolio overview and general analyst resume.
-- [Featured project highlights](https://shreshta714-polaris.github.io/#highlights): Four featured project previews with direct case-study links.
+- [Home](https://shreshta714-polaris.github.io/): Portfolio overview and resume.
+- [Featured project highlights](https://shreshta714-polaris.github.io/#highlights): Three featured project previews with direct case-study links.
 - [Work experience overview](https://shreshta714-polaris.github.io/#career-preview): Concise role summaries and links to complete work experience.
 - [Projects](https://shreshta714-polaris.github.io/projects.html): Selected projects, filters and evidence.
 - [Experience](https://shreshta714-polaris.github.io/experience.html): Research, enrollment operations and business operations analytics.
