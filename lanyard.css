@@ -46,3 +46,8 @@
 /* Allow a phone user to scroll down without getting trapped in the card.
    Sideways drags still deliver momentum and rotate the solid badge. */
 @media(pointer:coarse){.badge-canvas{touch-action:pan-y}}
+
+/* Photograph crop matches the WebGL card texture, avoiding the black circular-avatar border. */
+.badge-card .portrait-frame img{position:absolute;display:block;max-width:none;width:192%;height:184.75%;left:-46%;top:-18.125%;object-fit:fill}
+.badge-card .portrait-cheek{top:43.2%}.badge-card .portrait-cheek-left{left:42.3%}.badge-card .portrait-cheek-right{left:66%}
+.badge-card .portrait-greeting.is-blushing .portrait-cheek{filter:opacity(.48)}

@@ -105,13 +105,14 @@
       const photoBg=g.createRadialGradient(384,310,60,384,435,540);
       photoBg.addColorStop(0,'#8f737c');photoBg.addColorStop(1,'#423039');
       g.fillStyle=photoBg;g.fillRect(x,y,s,s);
-      g.drawImage(image,x,y,s,s);
+      // Frame the supplied LinkedIn photo inside its circular boundary. No retouching.
+      g.drawImage(image,image.naturalWidth*368/1536,image.naturalHeight*145/1478,image.naturalWidth*800/1536,image.naturalHeight*800/1478,x,y,s,s);
       if(blush){
         g.globalCompositeOperation='multiply';
-        for(const cx of [.37,.63]){
-          g.save();g.translate(x+s*cx,y+s*.464);g.scale(1,.55);
+        for(const cx of [.423,.66]){
+          g.save();g.translate(x+s*cx,y+s*.432);g.scale(1,.55);
           const r=s*.064, p=g.createRadialGradient(0,0,0,0,0,r);
-          p.addColorStop(0,'rgba(231,130,148,.44)');p.addColorStop(1,'rgba(231,130,148,0)');
+          p.addColorStop(0,'rgba(231,130,148,.20)');p.addColorStop(1,'rgba(231,130,148,0)');
           g.fillStyle=p;g.fillRect(-r,-r,2*r,2*r);g.restore();
         }
       }
